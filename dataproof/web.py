@@ -7,7 +7,7 @@ import tempfile
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
-from .core import AnalysisError, Config, load_table, run
+from .core import AnalysisError, Config, ProviderError, load_table, run
 
 PAGE = """<!doctype html><html lang='en'><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'>
 <title>DataProof</title><style>body{font:16px system-ui;max-width:850px;margin:50px auto;padding:0 18px;color:#172334;background:#f7f9fc}main{background:white;padding:30px;border-radius:16px;box-shadow:0 8px 30px #15243a14}h1{margin-top:0}label{display:block;margin:18px 0 7px;font-weight:650}input,textarea,select,button{font:inherit;padding:10px;border:1px solid #b6c5d4;border-radius:8px}textarea{width:95%;min-height:85px}button{background:#19476d;color:white;cursor:pointer;margin-top:18px}pre{white-space:pre-wrap;background:#edf3f7;padding:14px;border-radius:8px;overflow:auto}.note{color:#526579}</style>
@@ -46,7 +46,7 @@ class Handler(BaseHTTPRequestHandler):
             Path("logs", trace_id + ".json").write_text(json.dumps(result, indent=2, default=str), encoding="utf-8")
             rendered = "<h2>Result</h2><pre>" + html.escape(json.dumps({"trace_id": trace_id, **result}, indent=2, default=str)) + "</pre>"
             self.respond(PAGE.replace("{result}", rendered))
-        except (AnalysisError, ValueError, OSError) as exc:
+        except (AnalysisError, ProviderError, ValueError, OSError) as exc:
             self.respond(PAGE.replace("{result}", "<p>" + html.escape(str(exc)) + "</p>"), 400)
         finally:
             if temp is not None:

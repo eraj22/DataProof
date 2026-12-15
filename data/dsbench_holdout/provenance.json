@@ -1,0 +1,171 @@
+{
+  "tables": [
+    {
+      "file": "weather.csv",
+      "competition_id": "00000015",
+      "workbook": "MO2017-Finals-Sec-4-Data-Diving.xlsb",
+      "sheet": "Data",
+      "rows": 6570,
+      "columns": [
+        "City Index",
+        "City",
+        "DATE",
+        "Rain (mm)",
+        "TMIN (F)",
+        "TMAX (F)"
+      ],
+      "sha256": "8b6292294ce96cfdd484151504af367bdf2d8660204c14396b3d09202d0c1a41"
+    },
+    {
+      "file": "cities.csv",
+      "competition_id": "00000015",
+      "workbook": "MO2017-Finals-Sec-4-Data-Diving.xlsb",
+      "sheet": "Cities",
+      "rows": 18,
+      "columns": [
+        "Index",
+        "City",
+        "State",
+        "LATITUDE",
+        "LONGITUDE",
+        "ELEVATION (m)",
+        "2010 Population"
+      ],
+      "sha256": "e219a6ccb77aeb336235925e5edd498c3ebe5613539b653412cc80cbece36d8b"
+    },
+    {
+      "file": "games.csv",
+      "competition_id": "00000011",
+      "workbook": "MO14-Purple-City.xlsx",
+      "sheet": "Data",
+      "rows": 67,
+      "columns": [
+        "Team A",
+        "Team B",
+        "Date",
+        "Location",
+        "Round",
+        "Knockout Stage"
+      ],
+      "sha256": "dcf79cc35fce4613885a2af81ff3215c7e1fef554a7bba6af01c6bb5cd8061c5"
+    },
+    {
+      "file": "letters.csv",
+      "competition_id": "00000009",
+      "workbook": "MO2017-Finals-Sec-3-Word-Play (1).xlsb",
+      "sheet": "Scoring",
+      "rows": 26,
+      "columns": [
+        "Letter",
+        "Points"
+      ],
+      "sha256": "0f733caafef5294a96c07c879d1e101f9cbb46bc2bff909262c20c0f49750025"
+    },
+    {
+      "file": "power_price.csv",
+      "competition_id": "00000001",
+      "workbook": "MO16-Round-1-Sec-2-Chip-Off-The-Old-Block.xlsx",
+      "sheet": "Assumptions",
+      "rows": 11,
+      "columns": [
+        "Year",
+        "Date Start",
+        "Date End",
+        "Price ($ per MWh)"
+      ],
+      "sha256": "ee23f3b562d31a5e5f98c64bd0f55fcb8ebbac33f19c28c434351369e2634e77"
+    },
+    {
+      "file": "company.csv",
+      "competition_id": "00000030",
+      "workbook": "MO14-Time-is-Money-Data.xlsx",
+      "sheet": "Data",
+      "rows": 23,
+      "columns": [
+        "Period End",
+        "Revenue",
+        "Opex",
+        "Capex - Class A",
+        "Capex - Class B"
+      ],
+      "sha256": "3b7a32cbfcb849fb33a16fddfa961291843685f44ecb161cff294ae00a7590c7"
+    },
+    {
+      "file": "houses.csv",
+      "competition_id": "00000022",
+      "workbook": "MO16-Round-1-Sec-4-Going-Around-in-Circles (1) (1).xlsx",
+      "sheet": "Assumptions",
+      "rows": 128,
+      "columns": [
+        "Category",
+        "Activity",
+        "Period",
+        "Houses"
+      ],
+      "sha256": "9be77f4b4698de0156e4f86cec0683ba8f7b55007e0df363f00c08cbd46638f1"
+    },
+    {
+      "file": "phone_plans.csv",
+      "competition_id": "00000028",
+      "workbook": "MO15-Round-1-Sec-4-Options-to-Call-Data.xlsx",
+      "sheet": "Data",
+      "rows": 6,
+      "columns": [
+        "Carrier",
+        "Cost per month ($)",
+        "Included minutes",
+        "Included text messages",
+        "Do text messages carry forward to the next month?",
+        "Included data",
+        "Additional minutes ($ per minute)",
+        "Additional text messages ($ per text message)",
+        "Additional data pack ($ per pack)",
+        "Additional data (MB per pack)"
+      ],
+      "sha256": "9364902b082dc40e7be5f5746ab5d806a83ebab249f96cfae235050a34dbcf87"
+    },
+    {
+      "file": "capex.csv",
+      "competition_id": "00000020",
+      "workbook": "MO16-Round-2-Sec-4-Maximize-the-Benefit.xlsx",
+      "sheet": "Inputs",
+      "rows": 100,
+      "columns": [
+        "Class",
+        "Year",
+        "Capex ($m)"
+      ],
+      "sha256": "36d0c0a14b7e84a6a8da36d9829e947559f14ff35a170665ab8807d074625910"
+    },
+    {
+      "file": "poker.csv",
+      "competition_id": "00000040",
+      "workbook": "\u201cAll-In\u201d-Excel-Challenge-Marking-File.xlsm",
+      "sheet": "Known",
+      "rows": 146,
+      "columns": [
+        "P1C1",
+        "P1C2",
+        "P1C3",
+        "P1C4",
+        "P1C5",
+        "P2C1",
+        "P2C2",
+        "P2C3",
+        "P2C4",
+        "P2C5",
+        "Highest Hand",
+        "Winner",
+        "Score1",
+        "Score2",
+        "Tie/DH"
+      ],
+      "sha256": "7955b709c8bb1487ab54ba2aa47115fd3071117f29a8525ad9de9e1d58c32a53"
+    }
+  ],
+  "agent_code_sha256_when_built": {
+    "dataproof/core.py": "1ad7183bffabb7a26703e9bab4385093d261a0248c2ef0061c05269fe595fb9a",
+    "dataproof/verifier.py": "dd00b9235f1006df9d1027e63e2804d56a946997bd7c3e972aa57716292b1e45",
+    "dataproof/codegen_agent.py": "55a0337471fca35f52d1bbb9982b04c1050f1b4a7185e9a1b2bde4ba169f5d93"
+  }
+}

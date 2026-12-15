@@ -1,0 +1,6116 @@
+{
+  "manifest": "data/dsbench_derived/manifest.json",
+  "mode": "E2_codegen",
+  "split": [
+    "test"
+  ],
+  "rows": [
+    {
+      "id": "dsd019",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1947.94,
+      "tokens": 802,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 8.47,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 599.27,
+          "code": "result = df['Voter ID'].mean()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1941.37,
+          "output": {
+            "value": 540504.886
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1941.39,
+          "value": 540504.886
+        }
+      ]
+    },
+    {
+      "id": "dsd020",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1902.32,
+      "tokens": 818,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 10.49,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 753.34,
+          "code": "import numpy as np\nresult = df['Voter ID'].sum()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1902.25,
+          "output": {
+            "value": 540504886
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1902.26,
+          "value": 540504886
+        }
+      ]
+    },
+    {
+      "id": "dsd021",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1832.05,
+      "tokens": 788,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 8.92,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 576.84,
+          "code": "result = df['Age'].max()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1831.98,
+          "output": {
+            "value": 70
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1831.99,
+          "value": 70
+        }
+      ]
+    },
+    {
+      "id": "dsd022",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2109.65,
+      "tokens": 883,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.48,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 777.81,
+          "code": "result = df['Age'].min()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2109.58,
+          "output": {
+            "value": 18
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2109.59,
+          "value": 18
+        }
+      ]
+    },
+    {
+      "id": "dsd023",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1942.87,
+      "tokens": 791,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.74,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 605.68,
+          "code": "result = df['Voter ID'].median()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1942.78,
+          "output": {
+            "value": 530036.5
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1942.8,
+          "value": 530036.5
+        }
+      ]
+    },
+    {
+      "id": "dsd024",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1918.48,
+      "tokens": 898,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.35,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 598.73,
+          "code": "result = df.shape[0]",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1918.4,
+          "output": {
+            "value": 1000
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1918.42,
+          "value": 1000
+        }
+      ]
+    },
+    {
+      "id": "dsd025",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1838.23,
+      "tokens": 838,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.46,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 600.07,
+          "code": "result = df.loc[df['Age'] > 46, 'Voter ID'].sum()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1838.16,
+          "output": {
+            "value": 263053142
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1838.17,
+          "value": 263053142
+        }
+      ]
+    },
+    {
+      "id": "dsd026",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 0,
+      "latency_ms": 2296.2,
+      "tokens": 1210,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.49,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1009.42,
+          "code": "import numpy as np\nnumeric_cols = df.select_dtypes(include=[np.number]).columns\nresult = df[numeric_cols].stack().mean()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2296.11,
+          "output": {
+            "value": 49156.96990909091
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2296.13,
+          "value": 49156.96990909091
+        }
+      ]
+    },
+    {
+      "id": "dsd027",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 0,
+      "latency_ms": 2987.62,
+      "tokens": 1706,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.12,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1624.66,
+          "code": "missing_counts=df.isna().sum();total_rows=len(df);cols_all_missing=missing_counts[missing_counts==total_rows].index.tolist();cols_high_missing=missing_counts[(missing_counts/total_rows)>0.9].index.tolist();result=f\"Columns with all missing values: {cols_all_missing}. Columns with >90% missing: {cols_high_missing}.\"",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2987.56,
+          "output": {
+            "value": "Columns with all missing values: ['column_6', 'column_10']. Columns with >90% missing: ['District', 'Start', 'End', 'column_6', 'column_10']."
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2987.58,
+          "value": "Columns with all missing values: ['column_6', 'column_10']. Columns with >90% missing: ['District', 'Start', 'End', 'column_6', 'column_10']."
+        }
+      ]
+    },
+    {
+      "id": "dsd028",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2006.83,
+      "tokens": 802,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.75,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 705.6,
+          "code": "result = df['Voter ID'].mean()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2006.77,
+          "output": {
+            "value": 540504.886
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2006.78,
+          "value": 540504.886
+        }
+      ]
+    },
+    {
+      "id": "dsd029",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2371.22,
+      "tokens": 818,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 7.25,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1070.04,
+          "code": "import numpy as np\nresult = df['Voter ID'].sum()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2371.16,
+          "output": {
+            "value": 540504886
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2371.17,
+          "value": 540504886
+        }
+      ]
+    },
+    {
+      "id": "dsd030",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2037.29,
+      "tokens": 783,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 10.72,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 568.42,
+          "code": "result = df['Age'].max()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2037.21,
+          "output": {
+            "value": 70
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2037.23,
+          "value": 70
+        }
+      ]
+    },
+    {
+      "id": "dsd031",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1888.43,
+      "tokens": 883,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.93,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 628.42,
+          "code": "result = df['Age'].min()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1888.37,
+          "output": {
+            "value": 18
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1888.38,
+          "value": 18
+        }
+      ]
+    },
+    {
+      "id": "dsd032",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2223.35,
+      "tokens": 791,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.35,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 842.13,
+          "code": "result = df['Voter ID'].median()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2223.29,
+          "output": {
+            "value": 530036.5
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2223.3,
+          "value": 530036.5
+        }
+      ]
+    },
+    {
+      "id": "dsd033",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2329.45,
+      "tokens": 898,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.17,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 986.38,
+          "code": "result = df.shape[0]",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2329.34,
+          "output": {
+            "value": 1000
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2329.37,
+          "value": 1000
+        }
+      ]
+    },
+    {
+      "id": "dsd034",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2719.11,
+      "tokens": 842,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.92,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1301.46,
+          "code": "result = df.loc[df['Age'] > 46.0, 'Voter ID'].sum()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2719.05,
+          "output": {
+            "value": 263053142
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2719.06,
+          "value": 263053142
+        }
+      ]
+    },
+    {
+      "id": "dsd035",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 0,
+      "latency_ms": 3385.36,
+      "tokens": 1210,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 13.29,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1042.52,
+          "code": "import numpy as np\nnumeric_cols = df.select_dtypes(include=[np.number]).columns\nresult = df[numeric_cols].stack().mean()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 3385.26,
+          "output": {
+            "value": 49156.96990909091
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 3385.29,
+          "value": 49156.96990909091
+        }
+      ]
+    },
+    {
+      "id": "dsd036",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 0,
+      "latency_ms": 2906.11,
+      "tokens": 1395,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 4.03,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1212.33,
+          "code": "result = \"The dataset now includes two new columns (column_6 and column_10) that are entirely missing, and the Start and End columns have been converted to string type, with many missing values in District, Start, and End.\"",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2906.02,
+          "output": {
+            "value": "The dataset now includes two new columns (column_6 and column_10) that are entirely missing, and the Start and End columns have been converted to string type, with many missing values in District, Start, and End."
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2906.05,
+          "value": "The dataset now includes two new columns (column_6 and column_10) that are entirely missing, and the Start and End columns have been converted to string type, with many missing values in District, Start, and End."
+        }
+      ]
+    },
+    {
+      "id": "dsd037",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1701.1,
+      "tokens": 1012,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 10.93,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 319.7,
+          "code": "result = df['180.0'].mean()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1701.01,
+          "output": {
+            "value": 671.2029166666667
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1701.03,
+          "value": 671.2029166666667
+        }
+      ]
+    },
+    {
+      "id": "dsd038",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2455.97,
+      "tokens": 1074,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.91,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 649.42,
+          "code": "result = df[\"180.0\"].sum()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2455.91,
+          "output": {
+            "value": 16108.87
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2455.92,
+          "value": 16108.87
+        }
+      ]
+    },
+    {
+      "id": "dsd039",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2186.46,
+      "tokens": 1050,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.0,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 594.76,
+          "code": "result = df['187.2'].max()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2186.4,
+          "output": {
+            "value": 648.96
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2186.41,
+          "value": 648.96
+        }
+      ]
+    },
+    {
+      "id": "dsd040",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2173.7,
+      "tokens": 1065,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.03,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 898.05,
+          "code": "result = df[\"187.2\"].min()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2173.64,
+          "output": {
+            "value": -200.0
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2173.65,
+          "value": -200.0
+        }
+      ]
+    },
+    {
+      "id": "dsd041",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1481.19,
+      "tokens": 1019,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.77,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 556.43,
+          "code": "result = df['180.0'].median()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1481.13,
+          "output": {
+            "value": 0.5
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1481.14,
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "id": "dsd042",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1579.63,
+      "tokens": 1049,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.0,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 595.96,
+          "code": "result = len(df)",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1579.58,
+          "output": {
+            "value": 24
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1579.59,
+          "value": 24
+        }
+      ]
+    },
+    {
+      "id": "dsd043",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1614.72,
+      "tokens": 1103,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.29,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 715.81,
+          "code": "result = df.loc[df[\"187.2\"] > 0.10500000000000001, \"180.0\"].sum()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1614.65,
+          "output": {
+            "value": 968.59
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1614.66,
+          "value": 968.59
+        }
+      ]
+    },
+    {
+      "id": "dsd044",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 0,
+      "latency_ms": 1516.98,
+      "tokens": 1048,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 10.32,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 661.23,
+          "code": "# Compute the overall average of all numeric values in the DataFrame\nresult = df.values.mean()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1516.94,
+          "output": {
+            "value": 161.93439971490713
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1516.95,
+          "value": 161.93439971490713
+        }
+      ]
+    },
+    {
+      "id": "dsd045",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 0,
+      "latency_ms": 1859.05,
+      "tokens": 1510,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.88,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1060.77,
+          "code": "# Compute the change from the first to the last column for each row\ncol_names = df.columns\nfirst_col = df[col_names[0]]\nlast_col = df[col_names[-1]]\n\n# Mean absolute change and percent change relative to the first column\nmean_change = (last_col - first_col).mean()\npercent_change = (last_col - first_col).mean() / first_col.mean() * 100\n\n# Store the result as a dictionary\nresult = {\n    \"mean_change\": mean_change,\n    \"percent_change\": percent_change\n}\n",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1858.99,
+          "output": {
+            "value": {
+              "mean_change": -655.2760024653436,
+              "percent_change": -97.6271089106079
+            }
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1859.0,
+          "value": {
+            "mean_change": -655.2760024653436,
+            "percent_change": -97.6271089106079
+          }
+        }
+      ]
+    },
+    {
+      "id": "dsd046",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1606.61,
+      "tokens": 644,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 3.5,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 695.81,
+          "code": "result = df['Number of Small systems installed'].mean()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1606.56,
+          "output": {
+            "value": 68.25
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1606.57,
+          "value": 68.25
+        }
+      ]
+    },
+    {
+      "id": "dsd047",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1493.98,
+      "tokens": 557,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 3.24,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 561.79,
+          "code": "result = df[\"Number of Small systems installed\"].sum()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1493.93,
+          "output": {
+            "value": 1638
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1493.94,
+          "value": 1638
+        }
+      ]
+    },
+    {
+      "id": "dsd048",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1515.73,
+      "tokens": 700,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 3.27,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 697.42,
+          "code": "result = df[\"Number of Large systems installed\"].max()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1515.68,
+          "output": {
+            "value": 67
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1515.69,
+          "value": 67
+        }
+      ]
+    },
+    {
+      "id": "dsd049",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1537.17,
+      "tokens": 632,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 3.25,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 603.76,
+          "code": "result = df['Number of Large systems installed'].min()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1537.12,
+          "output": {
+            "value": 33
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1537.13,
+          "value": 33
+        }
+      ]
+    },
+    {
+      "id": "dsd050",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1574.11,
+      "tokens": 553,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 3.29,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 706.21,
+          "code": "result = df['Number of Small systems installed'].median()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1574.07,
+          "output": {
+            "value": 71.0
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1574.08,
+          "value": 71.0
+        }
+      ]
+    },
+    {
+      "id": "dsd051",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1479.59,
+      "tokens": 644,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 3.1,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 613.84,
+          "code": "result = df.shape[0]",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1479.55,
+          "output": {
+            "value": 24
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1479.56,
+          "value": 24
+        }
+      ]
+    },
+    {
+      "id": "dsd052",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1718.3,
+      "tokens": 672,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 3.5,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 790.75,
+          "code": "# Filter rows where Number of Large systems installed is greater than 55.5\nfiltered = df[df['Number of Large systems installed'] > 55.5]\n# Sum the Number of Small systems installed in those rows\nresult = filtered['Number of Small systems installed'].sum()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1718.25,
+          "output": {
+            "value": 996
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1718.26,
+          "value": 996
+        }
+      ]
+    },
+    {
+      "id": "dsd053",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 0,
+      "latency_ms": 1690.66,
+      "tokens": 857,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 3.17,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 908.36,
+          "code": "# Compute the overall average of all numeric values in the DataFrame\nnumeric_df = df.select_dtypes(include=[np.number])\n# Flatten all numeric values into a single array\nall_values = numeric_df.values.ravel()\n# Compute the mean, handling potential empty array\nresult = float(np.mean(all_values)) if all_values.size > 0 else None",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1690.62,
+          "output": {
+            "value": 30.753211575651374
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1690.63,
+          "value": 30.753211575651374
+        }
+      ]
+    },
+    {
+      "id": "dsd054",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 0,
+      "latency_ms": 1688.91,
+      "tokens": 852,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 3.6,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 844.29,
+          "code": "# Compute changes between the first and last month in the dataset\n# Assuming df is already loaded\n# Identify numeric columns\nnumeric_cols = ['Number of Small systems installed',\n                'Number of Large systems installed',\n                '1.00 AUD:USD.\\n 1 AUD is equal to:',\n                '1.00 USD: AUD.\\n1 USD is equal to:']\n\n# Calculate differences\nfirst = df.iloc[0]\nlast = df.iloc[-1]\nchanges = {}\nfor col in numeric_cols:\n    changes[col] = float(last[col] - first[col])\n\n# Store result in a variable\nresult = changes\n",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1688.87,
+          "output": {
+            "value": {
+              "Number of Small systems installed": 57.0,
+              "Number of Large systems installed": 34.0,
+              "1.00 AUD:USD.\n 1 AUD is equal to:": 0.15000000000000002,
+              "1.00 USD: AUD.\n1 USD is equal to:": -0.15807710790554153
+            }
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1688.88,
+          "value": {
+            "Number of Small systems installed": 57.0,
+            "Number of Large systems installed": 34.0,
+            "1.00 AUD:USD.\n 1 AUD is equal to:": 0.15000000000000002,
+            "1.00 USD: AUD.\n1 USD is equal to:": -0.15807710790554153
+          }
+        }
+      ]
+    },
+    {
+      "id": "dsd019",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1392.56,
+      "tokens": 798,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 10.23,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 572.39,
+          "code": "result = df['Voter ID'].mean()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1392.51,
+          "output": {
+            "value": 540504.886
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1392.52,
+          "value": 540504.886
+        }
+      ]
+    },
+    {
+      "id": "dsd020",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1609.8,
+      "tokens": 818,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.68,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 711.97,
+          "code": "import numpy as np\nresult = df['Voter ID'].sum()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1609.74,
+          "output": {
+            "value": 540504886
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1609.75,
+          "value": 540504886
+        }
+      ]
+    },
+    {
+      "id": "dsd021",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1559.46,
+      "tokens": 783,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 8.53,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 714.92,
+          "code": "result = df['Age'].max()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1559.41,
+          "output": {
+            "value": 70
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1559.42,
+          "value": 70
+        }
+      ]
+    },
+    {
+      "id": "dsd022",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1805.08,
+      "tokens": 883,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 10.41,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 946.69,
+          "code": "result = df['Age'].min()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1805.03,
+          "output": {
+            "value": 18
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1805.04,
+          "value": 18
+        }
+      ]
+    },
+    {
+      "id": "dsd023",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1388.75,
+      "tokens": 791,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.75,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 601.61,
+          "code": "result = df['Voter ID'].median()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1388.7,
+          "output": {
+            "value": 530036.5
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1388.71,
+          "value": 530036.5
+        }
+      ]
+    },
+    {
+      "id": "dsd024",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1549.49,
+      "tokens": 898,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.22,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 609.53,
+          "code": "result = df.shape[0]",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1549.45,
+          "output": {
+            "value": 1000
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1549.45,
+          "value": 1000
+        }
+      ]
+    },
+    {
+      "id": "dsd025",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1351.49,
+      "tokens": 838,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 8.65,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 561.54,
+          "code": "result = df.loc[df['Age'] > 46, 'Voter ID'].sum()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1351.45,
+          "output": {
+            "value": 263053142
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1351.45,
+          "value": 263053142
+        }
+      ]
+    },
+    {
+      "id": "dsd026",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 0,
+      "latency_ms": 1610.26,
+      "tokens": 1085,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.14,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 673.95,
+          "code": "# Compute the average of all numeric values in the dataframe\nnumeric_df = df.select_dtypes(include=[np.number])\n# Flatten all numeric values into a single array\nall_values = numeric_df.values.flatten()\n# Calculate the mean\nresult = float(np.mean(all_values))",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1610.2,
+          "output": {
+            "value": NaN
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1610.21,
+          "value": NaN
+        }
+      ]
+    },
+    {
+      "id": "dsd027",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 0,
+      "latency_ms": 2155.15,
+      "tokens": 1395,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 8.98,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1295.92,
+          "code": "result = \"The dataset now includes two new columns (column_6 and column_10) that are entirely missing, and the Start and End columns have been converted to string type, with many missing values in District, Start, and End.\"",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2155.1,
+          "output": {
+            "value": "The dataset now includes two new columns (column_6 and column_10) that are entirely missing, and the Start and End columns have been converted to string type, with many missing values in District, Start, and End."
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2155.11,
+          "value": "The dataset now includes two new columns (column_6 and column_10) that are entirely missing, and the Start and End columns have been converted to string type, with many missing values in District, Start, and End."
+        }
+      ]
+    },
+    {
+      "id": "dsd028",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1823.41,
+      "tokens": 802,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 10.31,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 969.31,
+          "code": "result = df['Voter ID'].mean()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1823.36,
+          "output": {
+            "value": 540504.886
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1823.37,
+          "value": 540504.886
+        }
+      ]
+    },
+    {
+      "id": "dsd029",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1726.04,
+      "tokens": 818,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 10.09,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 770.88,
+          "code": "import numpy as np\nresult = df['Voter ID'].sum()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1725.98,
+          "output": {
+            "value": 540504886
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1725.99,
+          "value": 540504886
+        }
+      ]
+    },
+    {
+      "id": "dsd030",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1444.33,
+      "tokens": 788,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.03,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 679.53,
+          "code": "result = df['Age'].max()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1444.28,
+          "output": {
+            "value": 70
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1444.29,
+          "value": 70
+        }
+      ]
+    },
+    {
+      "id": "dsd031",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1445.08,
+      "tokens": 883,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.51,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 646.75,
+          "code": "result = df['Age'].min()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1445.03,
+          "output": {
+            "value": 18
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1445.04,
+          "value": 18
+        }
+      ]
+    },
+    {
+      "id": "dsd032",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1364.67,
+      "tokens": 791,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.29,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 538.33,
+          "code": "result = df['Voter ID'].median()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1364.62,
+          "output": {
+            "value": 530036.5
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1364.63,
+          "value": 530036.5
+        }
+      ]
+    },
+    {
+      "id": "dsd033",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1558.72,
+      "tokens": 898,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 6.89,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 672.67,
+          "code": "result = df.shape[0]",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1558.67,
+          "output": {
+            "value": 1000
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1558.68,
+          "value": 1000
+        }
+      ]
+    },
+    {
+      "id": "dsd034",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1479.99,
+      "tokens": 838,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 8.68,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 557.9,
+          "code": "result = df.loc[df['Age'] > 46, 'Voter ID'].sum()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1479.95,
+          "output": {
+            "value": 263053142
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1479.96,
+          "value": 263053142
+        }
+      ]
+    },
+    {
+      "id": "dsd035",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 0,
+      "latency_ms": 1852.07,
+      "tokens": 1210,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.67,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 984.47,
+          "code": "import numpy as np\nnumeric_cols = df.select_dtypes(include=[np.number]).columns\nresult = df[numeric_cols].stack().mean()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1852.02,
+          "output": {
+            "value": 49156.96990909091
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1852.03,
+          "value": 49156.96990909091
+        }
+      ]
+    },
+    {
+      "id": "dsd036",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 0,
+      "latency_ms": 2666.72,
+      "tokens": 1395,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.14,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1306.38,
+          "code": "result = \"The dataset now includes two new columns (column_6 and column_10) that are entirely missing, and the Start and End columns have been converted to string type, with many missing values in District, Start, and End.\"",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2666.67,
+          "output": {
+            "value": "The dataset now includes two new columns (column_6 and column_10) that are entirely missing, and the Start and End columns have been converted to string type, with many missing values in District, Start, and End."
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2666.68,
+          "value": "The dataset now includes two new columns (column_6 and column_10) that are entirely missing, and the Start and End columns have been converted to string type, with many missing values in District, Start, and End."
+        }
+      ]
+    },
+    {
+      "id": "dsd037",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1941.78,
+      "tokens": 1013,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.61,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 534.54,
+          "code": "result = df['180.0'].mean()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1941.71,
+          "output": {
+            "value": 671.2029166666667
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1941.72,
+          "value": 671.2029166666667
+        }
+      ]
+    },
+    {
+      "id": "dsd038",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 4247.56,
+      "tokens": 1074,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 10.22,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 3088.72,
+          "code": "result = df[\"180.0\"].sum()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 4247.49,
+          "output": {
+            "value": 16108.87
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 4247.5,
+          "value": 16108.87
+        }
+      ]
+    },
+    {
+      "id": "dsd039",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 4079.57,
+      "tokens": 1182,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 10.19,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 2852.95,
+          "code": "result = df[\"187.2\"].max()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 4079.51,
+          "output": {
+            "value": 648.96
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 4079.52,
+          "value": 648.96
+        }
+      ]
+    },
+    {
+      "id": "dsd040",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 4266.46,
+      "tokens": 1065,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 10.86,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 3029.53,
+          "code": "result = df[\"187.2\"].min()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 4266.39,
+          "output": {
+            "value": -200.0
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 4266.4,
+          "value": -200.0
+        }
+      ]
+    },
+    {
+      "id": "dsd041",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 3972.86,
+      "tokens": 1026,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.94,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 2854.33,
+          "code": "import numpy as np\nresult = df['180.0'].median()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 3972.79,
+          "output": {
+            "value": 0.5
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 3972.8,
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "id": "dsd042",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 4284.06,
+      "tokens": 1049,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.83,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 3061.84,
+          "code": "result = len(df)",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 4283.98,
+          "output": {
+            "value": 24
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 4283.99,
+          "value": 24
+        }
+      ]
+    },
+    {
+      "id": "dsd043",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 4199.47,
+      "tokens": 1103,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.54,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 2878.93,
+          "code": "result = df.loc[df[\"187.2\"] > 0.10500000000000001, \"180.0\"].sum()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 4199.42,
+          "output": {
+            "value": 968.59
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 4199.42,
+          "value": 968.59
+        }
+      ]
+    },
+    {
+      "id": "dsd044",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 0,
+      "latency_ms": 3940.32,
+      "tokens": 1048,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.98,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 2742.53,
+          "code": "# Compute the overall average of all numeric values in the DataFrame\nresult = df.values.mean()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 3940.27,
+          "output": {
+            "value": 161.93439971490713
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 3940.28,
+          "value": 161.93439971490713
+        }
+      ]
+    },
+    {
+      "id": "dsd045",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 0,
+      "latency_ms": 2549.06,
+      "tokens": 1510,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.18,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1262.62,
+          "code": "# Compute the change from the first to the last column for each row\ncol_names = df.columns\nfirst_col = df[col_names[0]]\nlast_col = df[col_names[-1]]\n\n# Mean absolute change and percent change relative to the first column\nmean_change = (last_col - first_col).mean()\npercent_change = (last_col - first_col).mean() / first_col.mean() * 100\n\n# Store the result as a dictionary\nresult = {\n    \"mean_change\": mean_change,\n    \"percent_change\": percent_change\n}\n",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2549.01,
+          "output": {
+            "value": {
+              "mean_change": -655.2760024653436,
+              "percent_change": -97.6271089106079
+            }
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2549.02,
+          "value": {
+            "mean_change": -655.2760024653436,
+            "percent_change": -97.6271089106079
+          }
+        }
+      ]
+    },
+    {
+      "id": "dsd046",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1872.6,
+      "tokens": 644,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 3.06,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 633.97,
+          "code": "result = df['Number of Small systems installed'].mean()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1872.53,
+          "output": {
+            "value": 68.25
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1872.54,
+          "value": 68.25
+        }
+      ]
+    },
+    {
+      "id": "dsd047",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1857.04,
+      "tokens": 557,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 3.77,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 543.62,
+          "code": "result = df[\"Number of Small systems installed\"].sum()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1856.98,
+          "output": {
+            "value": 1638
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1856.99,
+          "value": 1638
+        }
+      ]
+    },
+    {
+      "id": "dsd048",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2079.5,
+      "tokens": 700,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 3.45,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 772.88,
+          "code": "result = df[\"Number of Large systems installed\"].max()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2079.42,
+          "output": {
+            "value": 67
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2079.44,
+          "value": 67
+        }
+      ]
+    },
+    {
+      "id": "dsd049",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2174.23,
+      "tokens": 659,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 3.52,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 834.32,
+          "code": "result = df['Number of Large systems installed'].min()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2174.17,
+          "output": {
+            "value": 33
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2174.18,
+          "value": 33
+        }
+      ]
+    },
+    {
+      "id": "dsd050",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1912.83,
+      "tokens": 553,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 3.74,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 596.32,
+          "code": "result = df['Number of Small systems installed'].median()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1912.76,
+          "output": {
+            "value": 71.0
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1912.78,
+          "value": 71.0
+        }
+      ]
+    },
+    {
+      "id": "dsd051",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1908.19,
+      "tokens": 644,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 3.76,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 409.54,
+          "code": "result = df.shape[0]",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1908.13,
+          "output": {
+            "value": 24
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1908.14,
+          "value": 24
+        }
+      ]
+    },
+    {
+      "id": "dsd052",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2294.85,
+      "tokens": 672,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 3.36,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 945.51,
+          "code": "# Filter rows where Number of Large systems installed is greater than 55.5\nfiltered = df[df['Number of Large systems installed'] > 55.5]\n# Sum the Number of Small systems installed in those rows\nresult = filtered['Number of Small systems installed'].sum()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2294.79,
+          "output": {
+            "value": 996
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2294.8,
+          "value": 996
+        }
+      ]
+    },
+    {
+      "id": "dsd053",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 0,
+      "latency_ms": 2170.06,
+      "tokens": 857,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 3.49,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 849.65,
+          "code": "# Compute the overall average of all numeric values in the DataFrame\nnumeric_df = df.select_dtypes(include=[np.number])\n# Flatten all numeric values into a single array\nall_values = numeric_df.values.ravel()\n# Compute the mean, handling potential empty array\nresult = float(np.mean(all_values)) if all_values.size > 0 else None",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2170.01,
+          "output": {
+            "value": 30.753211575651374
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2170.02,
+          "value": 30.753211575651374
+        }
+      ]
+    },
+    {
+      "id": "dsd054",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 0,
+      "latency_ms": 2757.21,
+      "tokens": 1393,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 3.74,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1439.68,
+          "code": "# Compute changes between consecutive months for numeric columns\nnumeric_cols = ['Number of Small systems installed', 'Number of Large systems installed', '1.00 AUD:USD.\\n 1 AUD is equal to:', '1.00 USD: AUD.\\n1 USD is equal to:']\n# Calculate differences\ndiffs = df[numeric_cols].diff().iloc[1:]\n# Summarize changes\nsummary = {\n    'small_system_change': {\n        'mean': diffs['Number of Small systems installed'].mean(),\n        'min': diffs['Number of Small systems installed'].min(),\n        'max': diffs['Number of Small systems installed'].max(),\n        'first': diffs['Number of Small systems installed'].iloc[0],\n        'last': diffs['Number of Small systems installed'].iloc[-1]\n    },\n    'large_system_change': {\n        'mean': diffs['Number of Large systems installed'].mean(),\n        'min': diffs['Number of Large systems installed'].min(),\n        'max': diffs['Number of Large systems installed'].max(),\n        'first': diffs['Number of Large systems installed'].iloc[0],\n        'last': diffs['Number of Large systems installed'].iloc[-1]\n    },\n    'AUD_to_USD_change': {\n        'mean': diffs['1.00 AUD:USD.\\n 1 AUD is equal to:'].mean(),\n        'min': diffs['1.00 AUD:USD.\\n 1 AUD is equal to:'].min(),\n        'max': diffs['1.00 AUD:USD.\\n 1 AUD is equal to:'].max(),\n        'first': diffs['1.00 AUD:USD.\\n 1 AUD is equal to:'].iloc[0],\n        'last': diffs['1.00 AUD:USD.\\n 1 AUD is equal to:'].iloc[-1]\n    },\n    'USD_to_AUD_change': {\n        'mean': diffs['1.00 USD: AUD.\\n1 USD is equal to:'].mean(),\n        'min': diffs['1.00 USD: AUD.\\n1 USD is equal to:'].min(),\n        'max': diffs['1.00 USD: AUD.\\n1 USD is equal to:'].max(),\n        'first': diffs['1.00 USD: AUD.\\n1 USD is equal to:'].iloc[0],\n        'last': diffs['1.00 USD: AUD.\\n1 USD is equal to:'].iloc[-1]\n    }\n}\nresult = summary\n",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2757.17,
+          "output": {
+            "value": {
+              "small_system_change": {
+                "mean": 2.4782608695652173,
+                "min": 2.0,
+                "max": 3.0,
+                "first": 3.0,
+                "last": 2.0
+              },
+              "large_system_change": {
+                "mean": 1.4782608695652173,
+                "min": 1.0,
+                "max": 2.0,
+                "first": 2.0,
+                "last": 1.0
+              },
+              "AUD_to_USD_change": {
+                "mean": 0.006521739130434784,
+                "min": -0.04300000000000004,
+                "max": 0.061999999999999944,
+                "first": -0.04200000000000004,
+                "last": -0.0029999999999998916
+              },
+              "USD_to_AUD_change": {
+                "mean": -0.006872917735023545,
+                "min": -0.0741035421493148,
+                "max": 0.055521845863424124,
+                "first": 0.05414324756355415,
+                "last": 0.0027030436271240355
+              }
+            }
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2757.18,
+          "value": {
+            "small_system_change": {
+              "mean": 2.4782608695652173,
+              "min": 2.0,
+              "max": 3.0,
+              "first": 3.0,
+              "last": 2.0
+            },
+            "large_system_change": {
+              "mean": 1.4782608695652173,
+              "min": 1.0,
+              "max": 2.0,
+              "first": 2.0,
+              "last": 1.0
+            },
+            "AUD_to_USD_change": {
+              "mean": 0.006521739130434784,
+              "min": -0.04300000000000004,
+              "max": 0.061999999999999944,
+              "first": -0.04200000000000004,
+              "last": -0.0029999999999998916
+            },
+            "USD_to_AUD_change": {
+              "mean": -0.006872917735023545,
+              "min": -0.0741035421493148,
+              "max": 0.055521845863424124,
+              "first": 0.05414324756355415,
+              "last": 0.0027030436271240355
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "dsd019",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1793.84,
+      "tokens": 798,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.76,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 543.81,
+          "code": "result = df['Voter ID'].mean()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1793.79,
+          "output": {
+            "value": 540504.886
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1793.8,
+          "value": 540504.886
+        }
+      ]
+    },
+    {
+      "id": "dsd020",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1945.18,
+      "tokens": 795,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.79,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 585.25,
+          "code": "result = df['Voter ID'].sum()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1945.11,
+          "output": {
+            "value": 540504886
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1945.12,
+          "value": 540504886
+        }
+      ]
+    },
+    {
+      "id": "dsd021",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1888.81,
+      "tokens": 788,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.86,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 672.01,
+          "code": "result = df['Age'].max()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1888.74,
+          "output": {
+            "value": 70
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1888.75,
+          "value": 70
+        }
+      ]
+    },
+    {
+      "id": "dsd022",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1935.18,
+      "tokens": 883,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 10.12,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 638.9,
+          "code": "result = df['Age'].min()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1935.1,
+          "output": {
+            "value": 18
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1935.12,
+          "value": 18
+        }
+      ]
+    },
+    {
+      "id": "dsd023",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1881.62,
+      "tokens": 791,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 10.26,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 596.71,
+          "code": "result = df['Voter ID'].median()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1881.55,
+          "output": {
+            "value": 530036.5
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1881.56,
+          "value": 530036.5
+        }
+      ]
+    },
+    {
+      "id": "dsd024",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2182.59,
+      "tokens": 898,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.11,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 851.36,
+          "code": "result = df.shape[0]",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2182.52,
+          "output": {
+            "value": 1000
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2182.54,
+          "value": 1000
+        }
+      ]
+    },
+    {
+      "id": "dsd025",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1835.43,
+      "tokens": 838,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.45,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 565.23,
+          "code": "result = df.loc[df['Age'] > 46, 'Voter ID'].sum()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1835.37,
+          "output": {
+            "value": 263053142
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1835.38,
+          "value": 263053142
+        }
+      ]
+    },
+    {
+      "id": "dsd026",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 0,
+      "latency_ms": 2465.05,
+      "tokens": 1210,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.77,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1001.17,
+          "code": "import numpy as np\nnumeric_cols = df.select_dtypes(include=[np.number]).columns\nresult = df[numeric_cols].stack().mean()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2464.99,
+          "output": {
+            "value": 49156.96990909091
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2465.01,
+          "value": 49156.96990909091
+        }
+      ]
+    },
+    {
+      "id": "dsd027",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 0,
+      "latency_ms": 2242.93,
+      "tokens": 1275,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.25,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1037.82,
+          "code": "# Identify columns with more than 90% missing values\nmissing_counts = df.isna().sum()\nhigh_missing = missing_counts[missing_counts > 0.9 * len(df)].index.tolist()\n# Prepare a summary of changes\nresult = f\"Columns with >90% missing: {', '.join(high_missing)}\"\n",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2242.88,
+          "output": {
+            "value": "Columns with >90% missing: District, Start, End, column_6, column_10"
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2242.89,
+          "value": "Columns with >90% missing: District, Start, End, column_6, column_10"
+        }
+      ]
+    },
+    {
+      "id": "dsd028",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1851.77,
+      "tokens": 798,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.85,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 503.37,
+          "code": "result = df['Voter ID'].mean()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1851.7,
+          "output": {
+            "value": 540504.886
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1851.71,
+          "value": 540504.886
+        }
+      ]
+    },
+    {
+      "id": "dsd029",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 154593.01,
+      "tokens": 2062,
+      "tool_calls": 2,
+      "llm_calls": 2,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 10.06,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 647.32,
+          "code": "import numpy as np\nresult = df['Voter ID'].sum()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 152383.43,
+          "output": {
+            "value": null
+          },
+          "error": "Execution exceeded 30 s."
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 153706.58,
+          "code": "# Ensure we pick the correct column even if there are hidden spaces\ncol = next(c for c in df.columns if 'Voter ID' in c)\n# Convert to numeric just in case and sum\nresult = pd.to_numeric(df[col], errors='coerce').sum()",
+          "provider": "codegen",
+          "attempt": 1
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 154592.96,
+          "output": {
+            "value": 540504886
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 154592.97,
+          "value": 540504886
+        }
+      ]
+    },
+    {
+      "id": "dsd030",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 34925.58,
+      "tokens": 788,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 15.04,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 34039.85,
+          "code": "result = df['Age'].max()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 34925.51,
+          "output": {
+            "value": 70
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 34925.52,
+          "value": 70
+        }
+      ]
+    },
+    {
+      "id": "dsd031",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1699.68,
+      "tokens": 883,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.57,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 738.14,
+          "code": "result = df['Age'].min()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1699.63,
+          "output": {
+            "value": 18
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1699.63,
+          "value": 18
+        }
+      ]
+    },
+    {
+      "id": "dsd032",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1661.89,
+      "tokens": 791,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.43,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 653.58,
+          "code": "result = df['Voter ID'].median()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1661.84,
+          "output": {
+            "value": 530036.5
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1661.85,
+          "value": 530036.5
+        }
+      ]
+    },
+    {
+      "id": "dsd033",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1588.89,
+      "tokens": 898,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.05,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 653.45,
+          "code": "result = df.shape[0]",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1588.83,
+          "output": {
+            "value": 1000
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1588.84,
+          "value": 1000
+        }
+      ]
+    },
+    {
+      "id": "dsd034",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1808.85,
+      "tokens": 839,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 6.94,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 862.46,
+          "code": "result = df.loc[df['Age'] > 46, 'Voter ID'].sum()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1808.81,
+          "output": {
+            "value": 263053142
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1808.82,
+          "value": 263053142
+        }
+      ]
+    },
+    {
+      "id": "dsd035",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 0,
+      "latency_ms": 2011.03,
+      "tokens": 1215,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.87,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1187.36,
+          "code": "result = df.select_dtypes(include=[np.number]).stack().mean()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2010.99,
+          "output": {
+            "value": 49156.96990909091
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2010.99,
+          "value": 49156.96990909091
+        }
+      ]
+    },
+    {
+      "id": "dsd036",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 4850.01,
+      "tokens": 3506,
+      "tool_calls": 2,
+      "llm_calls": 2,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 10.36,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1993.77,
+          "code": "import pandas as pd\\nmissing_counts = df.isna().sum()\\nmissing_cols = missing_counts[missing_counts > 0].index.tolist()\\nnew_cols = [c for c in missing_cols if c not in ['District', 'Start', 'End']]\\nresult = {'missing_columns': missing_cols, 'missing_counts': missing_counts[missing_counts > 0].to_dict(), 'new_columns': new_cols}",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 3016.49,
+          "output": {
+            "value": null
+          },
+          "error": "Traceback (most recent call last):\n  File \"C:\\Users\\zaman\\AppData\\Local\\Temp\\dataproof_codegen_159z2i6f\\runner.py\", line 8, in <module>\n    exec(code, scope)\n  File \"<string>\", line 1\n    import pandas as pd\\nmissing_counts = df.isna().sum()\\nmissing_cols = missing_counts[missing_counts > 0].index.tolist()\\nnew_cols = [c for c in missing_cols if c not in ['District', 'Start', 'End']]\\nresult = {'missing_columns': missing_cols, 'missing_counts': missing_counts[missing_counts > 0].to_dict(), 'new_columns': new_cols}\n                        ^\nSyntaxError: unexpected character after line continuation character\n"
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 3872.17,
+          "code": "import pandas as pd\\nmissing_counts = df.isna().sum()\\nmissing_cols = missing_counts[missing_counts > 0].index.tolist()\\nnew_cols = [c for c in missing_cols if c not in ['District', 'Start', 'End']]\\nresult = {'missing_columns': missing_cols, 'missing_counts': missing_counts[missing_counts > 0].to_dict(), 'new_columns': new_cols}",
+          "provider": "codegen",
+          "attempt": 1
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 4849.94,
+          "output": {
+            "value": null
+          },
+          "error": "Traceback (most recent call last):\n  File \"C:\\Users\\zaman\\AppData\\Local\\Temp\\dataproof_codegen_qwj8qsmu\\runner.py\", line 8, in <module>\n    exec(code, scope)\n  File \"<string>\", line 1\n    import pandas as pd\\nmissing_counts = df.isna().sum()\\nmissing_cols = missing_counts[missing_counts > 0].index.tolist()\\nnew_cols = [c for c in missing_cols if c not in ['District', 'Start', 'End']]\\nresult = {'missing_columns': missing_cols, 'missing_counts': missing_counts[missing_counts > 0].to_dict(), 'new_columns': new_cols}\n                        ^\nSyntaxError: unexpected character after line continuation character\n"
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 4849.97,
+          "reason": "Code failed after self-debugging: Traceback (most recent call last):\n  File \"C:\\Users\\zaman\\AppData\\Local\\Temp\\dataproof_codegen_qwj8qsmu\\runner.py\", line 8, in <module>\n    exec(code, scope)\n  File \"<string>\", line 1\n    import pandas as pd\\nmissing_counts = df.isna().sum()\\nmissing_cols = missing_counts[missing_counts > 0].index.tolist()\\nnew_cols = [c for c in missing_cols if c not in ['District', 'Start', 'End']]\\nresult = {'missing_columns': missing_cols, 'missing_counts': missing_counts[missing_counts > 0].to_dict(), 'new_columns': new_cols}\n                        ^\nSyntaxError: unexpected character after line continuation character\n"
+        }
+      ]
+    },
+    {
+      "id": "dsd037",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2028.7,
+      "tokens": 1013,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 5.26,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 278.34,
+          "code": "result = df['180.0'].mean()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2028.65,
+          "output": {
+            "value": 671.2029166666667
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2028.66,
+          "value": 671.2029166666667
+        }
+      ]
+    },
+    {
+      "id": "dsd038",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2964.83,
+      "tokens": 1074,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 16.14,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1767.63,
+          "code": "result = df[\"180.0\"].sum()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2964.78,
+          "output": {
+            "value": 16108.87
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2964.79,
+          "value": 16108.87
+        }
+      ]
+    },
+    {
+      "id": "dsd039",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1761.67,
+      "tokens": 1050,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 7.02,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 741.87,
+          "code": "result = df['187.2'].max()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1761.63,
+          "output": {
+            "value": 648.96
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1761.64,
+          "value": 648.96
+        }
+      ]
+    },
+    {
+      "id": "dsd040",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1670.1,
+      "tokens": 1065,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 10.98,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 669.04,
+          "code": "result = df[\"187.2\"].min()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1670.05,
+          "output": {
+            "value": -200.0
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1670.06,
+          "value": -200.0
+        }
+      ]
+    },
+    {
+      "id": "dsd041",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2722.2,
+      "tokens": 1019,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.74,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1320.16,
+          "code": "result = df['180.0'].median()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2722.14,
+          "output": {
+            "value": 0.5
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2722.15,
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "id": "dsd042",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 3143.65,
+      "tokens": 1064,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 12.43,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1874.35,
+          "code": "result = 24",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 3143.59,
+          "output": {
+            "value": 24
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 3143.6,
+          "value": 24
+        }
+      ]
+    },
+    {
+      "id": "dsd043",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2738.36,
+      "tokens": 1095,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 7.25,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1125.36,
+          "code": "result = df[df[\"187.2\"] > 0.10500000000000001][\"180.0\"].sum()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2738.29,
+          "output": {
+            "value": 968.59
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2738.3,
+          "value": 968.59
+        }
+      ]
+    },
+    {
+      "id": "dsd044",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 0,
+      "latency_ms": 3027.28,
+      "tokens": 1048,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 12.12,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1302.76,
+          "code": "# Compute the overall average of all numeric values in the DataFrame\nresult = df.values.mean()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 3027.2,
+          "output": {
+            "value": 161.93439971490713
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 3027.21,
+          "value": 161.93439971490713
+        }
+      ]
+    },
+    {
+      "id": "dsd045",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 0,
+      "latency_ms": 3198.98,
+      "tokens": 1510,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.96,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1646.8,
+          "code": "# Compute the change from the first to the last column for each row\ncol_names = df.columns\nfirst_col = df[col_names[0]]\nlast_col = df[col_names[-1]]\n\n# Mean absolute change and percent change relative to the first column\nmean_change = (last_col - first_col).mean()\npercent_change = (last_col - first_col).mean() / first_col.mean() * 100\n\n# Store the result as a dictionary\nresult = {\n    \"mean_change\": mean_change,\n    \"percent_change\": percent_change\n}\n",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 3198.93,
+          "output": {
+            "value": {
+              "mean_change": -655.2760024653436,
+              "percent_change": -97.6271089106079
+            }
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 3198.94,
+          "value": {
+            "mean_change": -655.2760024653436,
+            "percent_change": -97.6271089106079
+          }
+        }
+      ]
+    },
+    {
+      "id": "dsd046",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2378.67,
+      "tokens": 582,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 4.26,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 731.16,
+          "code": "result = df['Number of Small systems installed'].mean()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2378.62,
+          "output": {
+            "value": 68.25
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2378.63,
+          "value": 68.25
+        }
+      ]
+    },
+    {
+      "id": "dsd047",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2864.52,
+      "tokens": 557,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 4.36,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1321.75,
+          "code": "result = df[\"Number of Small systems installed\"].sum()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2864.46,
+          "output": {
+            "value": 1638
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2864.47,
+          "value": 1638
+        }
+      ]
+    },
+    {
+      "id": "dsd048",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2798.75,
+      "tokens": 700,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 2.34,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1468.72,
+          "code": "result = df[\"Number of Large systems installed\"].max()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2798.7,
+          "output": {
+            "value": 67
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2798.71,
+          "value": 67
+        }
+      ]
+    },
+    {
+      "id": "dsd049",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2457.4,
+      "tokens": 659,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 4.33,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1363.2,
+          "code": "result = df['Number of Large systems installed'].min()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2457.34,
+          "output": {
+            "value": 33
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2457.35,
+          "value": 33
+        }
+      ]
+    },
+    {
+      "id": "dsd050",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2766.75,
+      "tokens": 553,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 3.94,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 886.97,
+          "code": "result = df['Number of Small systems installed'].median()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2766.7,
+          "output": {
+            "value": 71.0
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2766.71,
+          "value": 71.0
+        }
+      ]
+    },
+    {
+      "id": "dsd051",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 3480.01,
+      "tokens": 644,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 4.4,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1654.82,
+          "code": "result = df.shape[0]",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 3479.96,
+          "output": {
+            "value": 24
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 3479.97,
+          "value": 24
+        }
+      ]
+    },
+    {
+      "id": "dsd052",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1765.78,
+      "tokens": 672,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 2.36,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 704.0,
+          "code": "# Filter rows where Number of Large systems installed is greater than 55.5\nfiltered = df[df['Number of Large systems installed'] > 55.5]\n# Sum the Number of Small systems installed in those rows\nresult = filtered['Number of Small systems installed'].sum()",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1765.71,
+          "output": {
+            "value": 996
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1765.73,
+          "value": 996
+        }
+      ]
+    },
+    {
+      "id": "dsd053",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 0,
+      "latency_ms": 3625.91,
+      "tokens": 857,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 2.38,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 2057.12,
+          "code": "# Compute the overall average of all numeric values in the DataFrame\nnumeric_df = df.select_dtypes(include=[np.number])\n# Flatten all numeric values into a single array\nall_values = numeric_df.values.ravel()\n# Compute the mean, handling potential empty array\nresult = float(np.mean(all_values)) if all_values.size > 0 else None",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 3625.88,
+          "output": {
+            "value": 30.753211575651374
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 3625.88,
+          "value": 30.753211575651374
+        }
+      ]
+    },
+    {
+      "id": "dsd054",
+      "split": "test",
+      "mode": "E2_codegen",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 0,
+      "latency_ms": 5866.54,
+      "tokens": 2799,
+      "tool_calls": 2,
+      "llm_calls": 2,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 2.35,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1760.32,
+          "code": "# Compute changes between the first and last month in the dataset\nfirst = df.iloc[0]\nlast = df.iloc[-1]\n\n# Calculate absolute changes\nsmall_change = last['Number of Small systems installed'] - first['Number of Small systems installed']\nlarge_change = last['Number of Large systems installed'] - first['Number of Large systems installed']\naud_to_usd_change = last['1.00 AUD:USD.\n 1 AUD is equal to:'] - first['1.00 AUD:USD.\n 1 AUD is equal to:']\nusd_to_aud_change = last['1.00 USD: AUD.\n1 USD is equal to:'] - first['1.00 USD: AUD.\n1 USD is equal to:']\n\n# Determine trend direction\nsmall_trend = 'increased' if small_change > 0 else ('decreased' if small_change < 0 else 'unchanged')\nlarge_trend = 'increased' if large_change > 0 else ('decreased' if large_change < 0 else 'unchanged')\naud_to_usd_trend = 'decreased' if aud_to_usd_change < 0 else ('increased' if aud_to_usd_change > 0 else 'unchanged')\nusd_to_aud_trend = 'increased' if usd_to_aud_change > 0 else ('decreased' if usd_to_aud_change < 0 else 'unchanged')\n\n# Store the summary in result\nresult = {\n    'small_systems': {\n        'change': small_change,\n        'trend': small_trend\n    },\n    'large_systems': {\n        'change': large_change,\n        'trend': large_trend\n    },\n    'AUD_to_USD': {\n        'change': aud_to_usd_change,\n        'trend': aud_to_usd_trend\n    },\n    'USD_to_AUD': {\n        'change': usd_to_aud_change,\n        'trend': usd_to_aud_trend\n    }\n}\n",
+          "provider": "codegen",
+          "attempt": 0
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 3225.2,
+          "output": {
+            "value": null
+          },
+          "error": "Traceback (most recent call last):\n  File \"C:\\Users\\zaman\\AppData\\Local\\Temp\\dataproof_codegen_5kv_5qt6\\runner.py\", line 8, in <module>\n    exec(code, scope)\n  File \"<string>\", line 8\n    aud_to_usd_change = last['1.00 AUD:USD.\n                             ^\nSyntaxError: unterminated string literal (detected at line 8)\n"
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 4335.33,
+          "code": "# Compute changes between the first and last month in the dataset\nfirst = df.iloc[0]\nlast = df.iloc[-1]\n\n# Calculate absolute changes\nsmall_change = last['Number of Small systems installed'] - first['Number of Small systems installed']\nlarge_change = last['Number of Large systems installed'] - first['Number of Large systems installed']\naud_to_usd_change = last['1.00 AUD:USD.\\n 1 AUD is equal to:'] - first['1.00 AUD:USD.\\n 1 AUD is equal to:']\nusd_to_aud_change = last['1.00 USD: AUD.\\n1 USD is equal to:'] - first['1.00 USD: AUD.\\n1 USD is equal to:']\n\n# Determine trend direction\nsmall_trend = 'increased' if small_change > 0 else ('decreased' if small_change < 0 else 'unchanged')\nlarge_trend = 'increased' if large_change > 0 else ('decreased' if large_change < 0 else 'unchanged')\naud_to_usd_trend = 'decreased' if aud_to_usd_change < 0 else ('increased' if aud_to_usd_change > 0 else 'unchanged')\nusd_to_aud_trend = 'increased' if usd_to_aud_change > 0 else ('decreased' if usd_to_aud_change < 0 else 'unchanged')\n\n# Store the summary in result\nresult = {\n    'small_systems': {\n        'change': small_change,\n        'trend': small_trend\n    },\n    'large_systems': {\n        'change': large_change,\n        'trend': large_trend\n    },\n    'AUD_to_USD': {\n        'change': aud_to_usd_change,\n        'trend': aud_to_usd_trend\n    },\n    'USD_to_AUD': {\n        'change': usd_to_aud_change,\n        'trend': usd_to_aud_trend\n    }\n}\n",
+          "provider": "codegen",
+          "attempt": 1
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 5866.5,
+          "output": {
+            "value": {
+              "small_systems": {
+                "change": "57",
+                "trend": "increased"
+              },
+              "large_systems": {
+                "change": "34",
+                "trend": "increased"
+              },
+              "AUD_to_USD": {
+                "change": 0.15000000000000002,
+                "trend": "increased"
+              },
+              "USD_to_AUD": {
+                "change": -0.15807710790554153,
+                "trend": "decreased"
+              }
+            }
+          },
+          "error": null
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 5866.51,
+          "value": {
+            "small_systems": {
+              "change": "57",
+              "trend": "increased"
+            },
+            "large_systems": {
+              "change": "34",
+              "trend": "increased"
+            },
+            "AUD_to_USD": {
+              "change": 0.15000000000000002,
+              "trend": "increased"
+            },
+            "USD_to_AUD": {
+              "change": -0.15807710790554153,
+              "trend": "decreased"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "accuracy_mean": 0.7777777777777778,
+  "accuracy_std": 0.0
+}

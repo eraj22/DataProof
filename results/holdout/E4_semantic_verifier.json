@@ -1,0 +1,1616 @@
+{
+  "fault_injection_split": "test",
+  "fault_injection": {
+    "clean": {
+      "v1_same_engine": {
+        "cases": 40,
+        "clean_acceptance": 1.0
+      },
+      "sql_only": {
+        "cases": 40,
+        "clean_acceptance": 1.0
+      },
+      "sql_plus_critic": {
+        "cases": 40,
+        "clean_acceptance": 0.8
+      }
+    },
+    "count_one_column": {
+      "v1_same_engine": {
+        "cases": 5,
+        "detection_rate": 0.0
+      },
+      "sql_only": {
+        "cases": 5,
+        "detection_rate": 0.0
+      },
+      "sql_plus_critic": {
+        "cases": 5,
+        "detection_rate": 0.0
+      }
+    },
+    "dropped_filter": {
+      "v1_same_engine": {
+        "cases": 17,
+        "detection_rate": 0.0
+      },
+      "sql_only": {
+        "cases": 17,
+        "detection_rate": 0.0
+      },
+      "sql_plus_critic": {
+        "cases": 17,
+        "detection_rate": 0.23529411764705888
+      }
+    },
+    "value_corruption": {
+      "v1_same_engine": {
+        "cases": 40,
+        "detection_rate": 1.0
+      },
+      "sql_only": {
+        "cases": 40,
+        "detection_rate": 1.0
+      },
+      "sql_plus_critic": {
+        "cases": 40,
+        "detection_rate": 1.0
+      }
+    },
+    "wrong_column": {
+      "v1_same_engine": {
+        "cases": 19,
+        "detection_rate": 0.0
+      },
+      "sql_only": {
+        "cases": 19,
+        "detection_rate": 0.0
+      },
+      "sql_plus_critic": {
+        "cases": 19,
+        "detection_rate": 0.5263157894736843
+      }
+    },
+    "wrong_operation": {
+      "v1_same_engine": {
+        "cases": 23,
+        "detection_rate": 0.0
+      },
+      "sql_only": {
+        "cases": 23,
+        "detection_rate": 0.0
+      },
+      "sql_plus_critic": {
+        "cases": 23,
+        "detection_rate": 0.6956521739130435
+      }
+    }
+  },
+  "replay_source": "results/holdout/E1.json",
+  "replay": {
+    "test": {
+      "answered_runs": 63,
+      "wrong_answers": 57,
+      "wrong_answers_caught": 3,
+      "correct_answers": 6,
+      "correct_answers_falsely_rejected": 0
+    }
+  },
+  "note": "Critic rules were written after the validation-split row-count failures; test-split numbers are the unbiased ones.",
+  "fault_injection_rows": [
+    {
+      "id": "hld001",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld001",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld001",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld001",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld001",
+      "kind": "dropped_filter",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld002",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld002",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld002",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld002",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld003",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld003",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld003",
+      "kind": "dropped_filter",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld004",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld004",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld004",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld004",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld007",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld007",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld007",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld007",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld007",
+      "kind": "dropped_filter",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld008",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld008",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld008",
+      "kind": "dropped_filter",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld009",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld009",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld009",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld009",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld010",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld010",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld010",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld010",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld013",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld013",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld013",
+      "kind": "dropped_filter",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld013",
+      "kind": "count_one_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld014",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld014",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld014",
+      "kind": "dropped_filter",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld014",
+      "kind": "count_one_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld015",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld015",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld015",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld016",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld016",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld016",
+      "kind": "count_one_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld019",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld019",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld019",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld020",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld020",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld020",
+      "kind": "dropped_filter",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld021",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld021",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld022",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld022",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld022",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld025",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld025",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld025",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld026",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld026",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld026",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld027",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld027",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld027",
+      "kind": "dropped_filter",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld028",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld028",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld031",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld031",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld031",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld031",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld032",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld032",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld032",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld032",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld032",
+      "kind": "dropped_filter",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld033",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld033",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld033",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld033",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld034",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld034",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld034",
+      "kind": "dropped_filter",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld037",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld037",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld037",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld037",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld037",
+      "kind": "dropped_filter",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld038",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld038",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld038",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld038",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld038",
+      "kind": "dropped_filter",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld039",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld039",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld039",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld039",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld040",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld040",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld043",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld043",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld043",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld043",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld044",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld044",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld045",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld045",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld045",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld045",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld046",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld046",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld046",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld049",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld049",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld049",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld049",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld049",
+      "kind": "dropped_filter",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld050",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld050",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld050",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld050",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld051",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld051",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld051",
+      "kind": "dropped_filter",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld052",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld052",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld052",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld052",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld052",
+      "kind": "dropped_filter",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld055",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld055",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld055",
+      "kind": "count_one_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld056",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld056",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld056",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld056",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld056",
+      "kind": "dropped_filter",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld057",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld057",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld057",
+      "kind": "dropped_filter",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld058",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "hld058",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "hld058",
+      "kind": "count_one_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    }
+  ],
+  "replay_rows": [
+    {
+      "id": "hld003",
+      "split": "test",
+      "repeat": 0,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld008",
+      "split": "test",
+      "repeat": 0,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld010",
+      "split": "test",
+      "repeat": 0,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld013",
+      "split": "test",
+      "repeat": 0,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld014",
+      "split": "test",
+      "repeat": 0,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld015",
+      "split": "test",
+      "repeat": 0,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld016",
+      "split": "test",
+      "repeat": 0,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld020",
+      "split": "test",
+      "repeat": 0,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld027",
+      "split": "test",
+      "repeat": 0,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld034",
+      "split": "test",
+      "repeat": 0,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld036",
+      "split": "test",
+      "repeat": 0,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld037",
+      "split": "test",
+      "repeat": 0,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld038",
+      "split": "test",
+      "repeat": 0,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld040",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld044",
+      "split": "test",
+      "repeat": 0,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld049",
+      "split": "test",
+      "repeat": 0,
+      "correct": false,
+      "independent_passed": false,
+      "reason": "SQL recomputation gave 0.0, executor gave 'Class AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass E'."
+    },
+    {
+      "id": "hld051",
+      "split": "test",
+      "repeat": 0,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld052",
+      "split": "test",
+      "repeat": 0,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld055",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld057",
+      "split": "test",
+      "repeat": 0,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld058",
+      "split": "test",
+      "repeat": 0,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld003",
+      "split": "test",
+      "repeat": 1,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld008",
+      "split": "test",
+      "repeat": 1,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld010",
+      "split": "test",
+      "repeat": 1,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld013",
+      "split": "test",
+      "repeat": 1,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld014",
+      "split": "test",
+      "repeat": 1,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld015",
+      "split": "test",
+      "repeat": 1,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld016",
+      "split": "test",
+      "repeat": 1,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld020",
+      "split": "test",
+      "repeat": 1,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld027",
+      "split": "test",
+      "repeat": 1,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld034",
+      "split": "test",
+      "repeat": 1,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld036",
+      "split": "test",
+      "repeat": 1,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld037",
+      "split": "test",
+      "repeat": 1,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld038",
+      "split": "test",
+      "repeat": 1,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld040",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld044",
+      "split": "test",
+      "repeat": 1,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld049",
+      "split": "test",
+      "repeat": 1,
+      "correct": false,
+      "independent_passed": false,
+      "reason": "SQL recomputation gave 0.0, executor gave 'Class AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass E'."
+    },
+    {
+      "id": "hld051",
+      "split": "test",
+      "repeat": 1,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld052",
+      "split": "test",
+      "repeat": 1,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld055",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld057",
+      "split": "test",
+      "repeat": 1,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld058",
+      "split": "test",
+      "repeat": 1,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld003",
+      "split": "test",
+      "repeat": 2,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld008",
+      "split": "test",
+      "repeat": 2,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld010",
+      "split": "test",
+      "repeat": 2,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld013",
+      "split": "test",
+      "repeat": 2,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld014",
+      "split": "test",
+      "repeat": 2,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld015",
+      "split": "test",
+      "repeat": 2,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld016",
+      "split": "test",
+      "repeat": 2,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld020",
+      "split": "test",
+      "repeat": 2,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld027",
+      "split": "test",
+      "repeat": 2,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld034",
+      "split": "test",
+      "repeat": 2,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld036",
+      "split": "test",
+      "repeat": 2,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld037",
+      "split": "test",
+      "repeat": 2,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld038",
+      "split": "test",
+      "repeat": 2,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld040",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld044",
+      "split": "test",
+      "repeat": 2,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld049",
+      "split": "test",
+      "repeat": 2,
+      "correct": false,
+      "independent_passed": false,
+      "reason": "SQL recomputation gave 0.0, executor gave 'Class AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass AClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass BClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass CClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass DClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass EClass E'."
+    },
+    {
+      "id": "hld051",
+      "split": "test",
+      "repeat": 2,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld052",
+      "split": "test",
+      "repeat": 2,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld055",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld057",
+      "split": "test",
+      "repeat": 2,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "hld058",
+      "split": "test",
+      "repeat": 2,
+      "correct": false,
+      "independent_passed": true,
+      "reason": ""
+    }
+  ]
+}

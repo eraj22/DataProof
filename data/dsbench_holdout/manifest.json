@@ -1,0 +1,1192 @@
+[
+  {
+    "id": "hld001",
+    "split": "test",
+    "file": "weather.csv",
+    "question": "How much rain did Seattle get over the whole year?",
+    "expected": 1194.9,
+    "status": "answered",
+    "category": "filtered",
+    "oracle_plan": {
+      "operation": "sum",
+      "column": "Rain (mm)",
+      "group_by": [],
+      "filters": [
+        {
+          "column": "City",
+          "op": "eq",
+          "value": "Seattle"
+        }
+      ]
+    },
+    "source_competition": "00000015"
+  },
+  {
+    "id": "hld002",
+    "split": "test",
+    "file": "weather.csv",
+    "question": "What was the hottest temperature recorded in Phoenix?",
+    "expected": 114,
+    "status": "answered",
+    "category": "filtered",
+    "oracle_plan": {
+      "operation": "max",
+      "column": "TMAX (F)",
+      "group_by": [],
+      "filters": [
+        {
+          "column": "City",
+          "op": "eq",
+          "value": "Phoenix"
+        }
+      ]
+    },
+    "source_competition": "00000015"
+  },
+  {
+    "id": "hld003",
+    "split": "test",
+    "file": "weather.csv",
+    "question": "On how many days did Chicago's low drop under 32 degrees?",
+    "expected": 113,
+    "status": "answered",
+    "category": "filtered",
+    "oracle_plan": {
+      "operation": "count",
+      "column": null,
+      "group_by": [],
+      "filters": [
+        {
+          "column": "City",
+          "op": "eq",
+          "value": "Chicago"
+        },
+        {
+          "column": "TMIN (F)",
+          "op": "lt",
+          "value": 32
+        }
+      ]
+    },
+    "source_competition": "00000015"
+  },
+  {
+    "id": "hld004",
+    "split": "test",
+    "file": "weather.csv",
+    "question": "Give me the average daily high for each city.",
+    "expected": [
+      {
+        "City": "Atlanta",
+        "value": 72.32054794520548
+      },
+      {
+        "City": "Boston",
+        "value": 61.26849315068493
+      },
+      {
+        "City": "Chicago",
+        "value": 60.19178082191781
+      },
+      {
+        "City": "Dallas",
+        "value": 77.43561643835616
+      },
+      {
+        "City": "Denver",
+        "value": 65.48219178082192
+      },
+      {
+        "City": "Detroit",
+        "value": 60.52876712328767
+      },
+      {
+        "City": "Houston",
+        "value": 79.66575342465754
+      },
+      {
+        "City": "Kansas City",
+        "value": 64.86575342465754
+      },
+      {
+        "City": "Los Angeles",
+        "value": 68.43013698630136
+      },
+      {
+        "City": "Miami",
+        "value": 82.96712328767123
+      },
+      {
+        "City": "Minneapolis",
+        "value": 56.917808219178085
+      },
+      {
+        "City": "New Orleans",
+        "value": 77.67123287671232
+      },
+      {
+        "City": "New York",
+        "value": 63.64657534246575
+      },
+      {
+        "City": "Phoenix",
+        "value": 86.55616438356165
+      },
+      {
+        "City": "Salt Lake City",
+        "value": 63.31506849315068
+      },
+      {
+        "City": "San Francisco",
+        "value": 65.4876712328767
+      },
+      {
+        "City": "Seattle",
+        "value": 59.66301369863014
+      },
+      {
+        "City": "Washington",
+        "value": 68.35342465753425
+      }
+    ],
+    "status": "answered",
+    "category": "grouped",
+    "oracle_plan": {
+      "operation": "mean",
+      "column": "TMAX (F)",
+      "group_by": [
+        "City"
+      ],
+      "filters": []
+    },
+    "source_competition": "00000015"
+  },
+  {
+    "id": "hld005",
+    "split": "test",
+    "file": "weather.csv",
+    "question": "Which city has the best weather?",
+    "expected": null,
+    "status": "clarify",
+    "category": "vague",
+    "oracle_plan": null,
+    "source_competition": "00000015"
+  },
+  {
+    "id": "hld006",
+    "split": "test",
+    "file": "weather.csv",
+    "question": "How humid was Miami in July?",
+    "expected": null,
+    "status": "clarify",
+    "category": "missing_data",
+    "oracle_plan": null,
+    "source_competition": "00000015"
+  },
+  {
+    "id": "hld007",
+    "split": "test",
+    "file": "cities.csv",
+    "question": "What is the combined 2010 population of the cities in California?",
+    "expected": 17164228,
+    "status": "answered",
+    "category": "filtered",
+    "oracle_plan": {
+      "operation": "sum",
+      "column": "2010 Population",
+      "group_by": [],
+      "filters": [
+        {
+          "column": "State",
+          "op": "eq",
+          "value": "California"
+        }
+      ]
+    },
+    "source_competition": "00000015"
+  },
+  {
+    "id": "hld008",
+    "split": "test",
+    "file": "cities.csv",
+    "question": "How many of these cities sit more than 300 metres above sea level?",
+    "expected": 5,
+    "status": "answered",
+    "category": "filtered",
+    "oracle_plan": {
+      "operation": "count",
+      "column": null,
+      "group_by": [],
+      "filters": [
+        {
+          "column": "ELEVATION (m)",
+          "op": "gt",
+          "value": 300
+        }
+      ]
+    },
+    "source_competition": "00000015"
+  },
+  {
+    "id": "hld009",
+    "split": "test",
+    "file": "cities.csv",
+    "question": "What's the median elevation across all the cities?",
+    "expected": 123.44999999999999,
+    "status": "answered",
+    "category": "simple",
+    "oracle_plan": {
+      "operation": "median",
+      "column": "ELEVATION (m)",
+      "group_by": [],
+      "filters": []
+    },
+    "source_competition": "00000015"
+  },
+  {
+    "id": "hld010",
+    "split": "test",
+    "file": "cities.csv",
+    "question": "How many distinct entries are there in the State column?",
+    "expected": 16,
+    "status": "answered",
+    "category": "simple",
+    "oracle_plan": {
+      "operation": "nunique",
+      "column": "State",
+      "group_by": [],
+      "filters": []
+    },
+    "source_competition": "00000015"
+  },
+  {
+    "id": "hld011",
+    "split": "test",
+    "file": "cities.csv",
+    "question": "Which cities are close to each other?",
+    "expected": null,
+    "status": "clarify",
+    "category": "vague",
+    "oracle_plan": null,
+    "source_competition": "00000015"
+  },
+  {
+    "id": "hld012",
+    "split": "test",
+    "file": "cities.csv",
+    "question": "How fast is the population growing?",
+    "expected": null,
+    "status": "clarify",
+    "category": "missing_data",
+    "oracle_plan": null,
+    "source_competition": "00000015"
+  },
+  {
+    "id": "hld013",
+    "split": "test",
+    "file": "games.csv",
+    "question": "How many games were played in Purple City?",
+    "expected": 6,
+    "status": "answered",
+    "category": "filtered",
+    "oracle_plan": {
+      "operation": "count",
+      "column": null,
+      "group_by": [],
+      "filters": [
+        {
+          "column": "Location",
+          "op": "eq",
+          "value": "Purple City"
+        }
+      ]
+    },
+    "source_competition": "00000011"
+  },
+  {
+    "id": "hld014",
+    "split": "test",
+    "file": "games.csv",
+    "question": "How many games took place after 31 May 2015?",
+    "expected": 15,
+    "status": "answered",
+    "category": "filtered",
+    "oracle_plan": {
+      "operation": "count",
+      "column": null,
+      "group_by": [],
+      "filters": [
+        {
+          "column": "Date",
+          "op": "gt",
+          "value": "2015-05-31"
+        }
+      ]
+    },
+    "source_competition": "00000011"
+  },
+  {
+    "id": "hld015",
+    "split": "test",
+    "file": "games.csv",
+    "question": "How many different venues hosted a game?",
+    "expected": 12,
+    "status": "answered",
+    "category": "simple",
+    "oracle_plan": {
+      "operation": "nunique",
+      "column": "Location",
+      "group_by": [],
+      "filters": []
+    },
+    "source_competition": "00000011"
+  },
+  {
+    "id": "hld016",
+    "split": "test",
+    "file": "games.csv",
+    "question": "For each location, how many games took place?",
+    "expected": [
+      {
+        "Location": "Black City",
+        "value": 7
+      },
+      {
+        "Location": "Blue City",
+        "value": 8
+      },
+      {
+        "Location": "Green City",
+        "value": 5
+      },
+      {
+        "Location": "Grey City",
+        "value": 6
+      },
+      {
+        "Location": "Lime City",
+        "value": 5
+      },
+      {
+        "Location": "Orange City",
+        "value": 5
+      },
+      {
+        "Location": "Pink City",
+        "value": 5
+      },
+      {
+        "Location": "Purple City",
+        "value": 6
+      },
+      {
+        "Location": "Red City",
+        "value": 5
+      },
+      {
+        "Location": "Violet City",
+        "value": 5
+      },
+      {
+        "Location": "White City",
+        "value": 5
+      },
+      {
+        "Location": "Yellow City",
+        "value": 5
+      }
+    ],
+    "status": "answered",
+    "category": "grouped",
+    "oracle_plan": {
+      "operation": "count",
+      "column": null,
+      "group_by": [
+        "Location"
+      ],
+      "filters": []
+    },
+    "source_competition": "00000011"
+  },
+  {
+    "id": "hld017",
+    "split": "test",
+    "file": "games.csv",
+    "question": "How were the recent games?",
+    "expected": null,
+    "status": "clarify",
+    "category": "vague",
+    "oracle_plan": null,
+    "source_competition": "00000011"
+  },
+  {
+    "id": "hld018",
+    "split": "test",
+    "file": "games.csv",
+    "question": "Which team won the most games?",
+    "expected": null,
+    "status": "clarify",
+    "category": "missing_data",
+    "oracle_plan": null,
+    "source_competition": "00000011"
+  },
+  {
+    "id": "hld019",
+    "split": "test",
+    "file": "letters.csv",
+    "question": "If you add up the points of every letter, what do you get?",
+    "expected": 87,
+    "status": "answered",
+    "category": "simple",
+    "oracle_plan": {
+      "operation": "sum",
+      "column": "Points",
+      "group_by": [],
+      "filters": []
+    },
+    "source_competition": "00000009"
+  },
+  {
+    "id": "hld020",
+    "split": "test",
+    "file": "letters.csv",
+    "question": "How many letters are worth at least 4 points?",
+    "expected": 10,
+    "status": "answered",
+    "category": "filtered",
+    "oracle_plan": {
+      "operation": "count",
+      "column": null,
+      "group_by": [],
+      "filters": [
+        {
+          "column": "Points",
+          "op": "ge",
+          "value": 4
+        }
+      ]
+    },
+    "source_competition": "00000009"
+  },
+  {
+    "id": "hld021",
+    "split": "test",
+    "file": "letters.csv",
+    "question": "What is a Q worth?",
+    "expected": 10,
+    "status": "answered",
+    "category": "filtered",
+    "oracle_plan": {
+      "operation": "max",
+      "column": "Points",
+      "group_by": [],
+      "filters": [
+        {
+          "column": "Letter",
+          "op": "eq",
+          "value": "Q"
+        }
+      ]
+    },
+    "source_competition": "00000009"
+  },
+  {
+    "id": "hld022",
+    "split": "test",
+    "file": "letters.csv",
+    "question": "What's the most points any single letter can score?",
+    "expected": 10,
+    "status": "answered",
+    "category": "simple",
+    "oracle_plan": {
+      "operation": "max",
+      "column": "Points",
+      "group_by": [],
+      "filters": []
+    },
+    "source_competition": "00000009"
+  },
+  {
+    "id": "hld023",
+    "split": "test",
+    "file": "letters.csv",
+    "question": "Are these the good letters?",
+    "expected": null,
+    "status": "clarify",
+    "category": "vague",
+    "oracle_plan": null,
+    "source_competition": "00000009"
+  },
+  {
+    "id": "hld024",
+    "split": "test",
+    "file": "letters.csv",
+    "question": "How often does each letter show up in English words?",
+    "expected": null,
+    "status": "clarify",
+    "category": "missing_data",
+    "oracle_plan": null,
+    "source_competition": "00000009"
+  },
+  {
+    "id": "hld025",
+    "split": "test",
+    "file": "power_price.csv",
+    "question": "What was the average market price over the eleven years?",
+    "expected": 57.72727272727273,
+    "status": "answered",
+    "category": "simple",
+    "oracle_plan": {
+      "operation": "mean",
+      "column": "Price ($ per MWh)",
+      "group_by": [],
+      "filters": []
+    },
+    "source_competition": "00000001"
+  },
+  {
+    "id": "hld026",
+    "split": "test",
+    "file": "power_price.csv",
+    "question": "What is the lowest price in the table?",
+    "expected": 20,
+    "status": "answered",
+    "category": "simple",
+    "oracle_plan": {
+      "operation": "min",
+      "column": "Price ($ per MWh)",
+      "group_by": [],
+      "filters": []
+    },
+    "source_competition": "00000001"
+  },
+  {
+    "id": "hld027",
+    "split": "test",
+    "file": "power_price.csv",
+    "question": "In how many years was the price above 60 dollars per MWh?",
+    "expected": 7,
+    "status": "answered",
+    "category": "filtered",
+    "oracle_plan": {
+      "operation": "count",
+      "column": null,
+      "group_by": [],
+      "filters": [
+        {
+          "column": "Price ($ per MWh)",
+          "op": "gt",
+          "value": 60
+        }
+      ]
+    },
+    "source_competition": "00000001"
+  },
+  {
+    "id": "hld028",
+    "split": "test",
+    "file": "power_price.csv",
+    "question": "What was the price in Year 5?",
+    "expected": 81,
+    "status": "answered",
+    "category": "filtered",
+    "oracle_plan": {
+      "operation": "max",
+      "column": "Price ($ per MWh)",
+      "group_by": [],
+      "filters": [
+        {
+          "column": "Year",
+          "op": "eq",
+          "value": "Year 5"
+        }
+      ]
+    },
+    "source_competition": "00000001"
+  },
+  {
+    "id": "hld029",
+    "split": "test",
+    "file": "power_price.csv",
+    "question": "Is the price reasonable?",
+    "expected": null,
+    "status": "clarify",
+    "category": "vague",
+    "oracle_plan": null,
+    "source_competition": "00000001"
+  },
+  {
+    "id": "hld030",
+    "split": "test",
+    "file": "power_price.csv",
+    "question": "How much electricity was sold in Year 3?",
+    "expected": null,
+    "status": "clarify",
+    "category": "missing_data",
+    "oracle_plan": null,
+    "source_competition": "00000001"
+  },
+  {
+    "id": "hld031",
+    "split": "test",
+    "file": "company.csv",
+    "question": "What does revenue add up to over all the years shown?",
+    "expected": 37966.41063647287,
+    "status": "answered",
+    "category": "simple",
+    "oracle_plan": {
+      "operation": "sum",
+      "column": "Revenue",
+      "group_by": [],
+      "filters": []
+    },
+    "source_competition": "00000030"
+  },
+  {
+    "id": "hld032",
+    "split": "test",
+    "file": "company.csv",
+    "question": "What was the average Opex in years when revenue exceeded 1000?",
+    "expected": 849.2751846129687,
+    "status": "answered",
+    "category": "filtered",
+    "oracle_plan": {
+      "operation": "mean",
+      "column": "Opex",
+      "group_by": [],
+      "filters": [
+        {
+          "column": "Revenue",
+          "op": "gt",
+          "value": 1000
+        }
+      ]
+    },
+    "source_competition": "00000030"
+  },
+  {
+    "id": "hld033",
+    "split": "test",
+    "file": "company.csv",
+    "question": "What is the largest Class B capex in any single year?",
+    "expected": 337.93,
+    "status": "answered",
+    "category": "simple",
+    "oracle_plan": {
+      "operation": "max",
+      "column": "Capex - Class B",
+      "group_by": [],
+      "filters": []
+    },
+    "source_competition": "00000030"
+  },
+  {
+    "id": "hld034",
+    "split": "test",
+    "file": "company.csv",
+    "question": "How many years have revenue below 1000?",
+    "expected": 5,
+    "status": "answered",
+    "category": "filtered",
+    "oracle_plan": {
+      "operation": "count",
+      "column": null,
+      "group_by": [],
+      "filters": [
+        {
+          "column": "Revenue",
+          "op": "lt",
+          "value": 1000
+        }
+      ]
+    },
+    "source_competition": "00000030"
+  },
+  {
+    "id": "hld035",
+    "split": "test",
+    "file": "company.csv",
+    "question": "How did the company do?",
+    "expected": null,
+    "status": "clarify",
+    "category": "vague",
+    "oracle_plan": null,
+    "source_competition": "00000030"
+  },
+  {
+    "id": "hld036",
+    "split": "test",
+    "file": "company.csv",
+    "question": "How many people did the company employ in 2018?",
+    "expected": null,
+    "status": "clarify",
+    "category": "missing_data",
+    "oracle_plan": null,
+    "source_competition": "00000030"
+  },
+  {
+    "id": "hld037",
+    "split": "test",
+    "file": "houses.csv",
+    "question": "How many Category C houses were sold altogether?",
+    "expected": 350,
+    "status": "answered",
+    "category": "filtered",
+    "oracle_plan": {
+      "operation": "sum",
+      "column": "Houses",
+      "group_by": [],
+      "filters": [
+        {
+          "column": "Category",
+          "op": "eq",
+          "value": "Category C"
+        },
+        {
+          "column": "Activity",
+          "op": "eq",
+          "value": "Sale"
+        }
+      ]
+    },
+    "source_competition": "00000022"
+  },
+  {
+    "id": "hld038",
+    "split": "test",
+    "file": "houses.csv",
+    "question": "How many houses were built in each category?",
+    "expected": [
+      {
+        "Category": "Category A",
+        "value": 540
+      },
+      {
+        "Category": "Category B",
+        "value": 510
+      },
+      {
+        "Category": "Category C",
+        "value": 350
+      },
+      {
+        "Category": "Category D",
+        "value": 230
+      }
+    ],
+    "status": "answered",
+    "category": "grouped",
+    "oracle_plan": {
+      "operation": "sum",
+      "column": "Houses",
+      "group_by": [
+        "Category"
+      ],
+      "filters": [
+        {
+          "column": "Activity",
+          "op": "eq",
+          "value": "Construction"
+        }
+      ]
+    },
+    "source_competition": "00000022"
+  },
+  {
+    "id": "hld039",
+    "split": "test",
+    "file": "houses.csv",
+    "question": "What's the biggest number of houses built for one category in a single period?",
+    "expected": 200,
+    "status": "answered",
+    "category": "filtered",
+    "oracle_plan": {
+      "operation": "max",
+      "column": "Houses",
+      "group_by": [],
+      "filters": [
+        {
+          "column": "Activity",
+          "op": "eq",
+          "value": "Construction"
+        }
+      ]
+    },
+    "source_competition": "00000022"
+  },
+  {
+    "id": "hld040",
+    "split": "test",
+    "file": "houses.csv",
+    "question": "How many rows does this table have?",
+    "expected": 128,
+    "status": "answered",
+    "category": "simple",
+    "oracle_plan": {
+      "operation": "count",
+      "column": null,
+      "group_by": [],
+      "filters": []
+    },
+    "source_competition": "00000022"
+  },
+  {
+    "id": "hld041",
+    "split": "test",
+    "file": "houses.csv",
+    "question": "Did we handle the houses well?",
+    "expected": null,
+    "status": "clarify",
+    "category": "vague",
+    "oracle_plan": null,
+    "source_competition": "00000022"
+  },
+  {
+    "id": "hld042",
+    "split": "test",
+    "file": "houses.csv",
+    "question": "How much money did the house sales bring in?",
+    "expected": null,
+    "status": "clarify",
+    "category": "missing_data",
+    "oracle_plan": null,
+    "source_competition": "00000022"
+  },
+  {
+    "id": "hld043",
+    "split": "test",
+    "file": "phone_plans.csv",
+    "question": "What is the average monthly cost across the carriers?",
+    "expected": 60.833333333333336,
+    "status": "answered",
+    "category": "simple",
+    "oracle_plan": {
+      "operation": "mean",
+      "column": "Cost per month ($)",
+      "group_by": [],
+      "filters": []
+    },
+    "source_competition": "00000028"
+  },
+  {
+    "id": "hld044",
+    "split": "test",
+    "file": "phone_plans.csv",
+    "question": "How many carriers list a price for an extra data pack?",
+    "expected": 5,
+    "status": "answered",
+    "category": "simple",
+    "oracle_plan": {
+      "operation": "count",
+      "column": "Additional data pack ($ per pack)",
+      "group_by": [],
+      "filters": []
+    },
+    "source_competition": "00000028"
+  },
+  {
+    "id": "hld045",
+    "split": "test",
+    "file": "phone_plans.csv",
+    "question": "What is the cheapest monthly cost on offer?",
+    "expected": 10,
+    "status": "answered",
+    "category": "simple",
+    "oracle_plan": {
+      "operation": "min",
+      "column": "Cost per month ($)",
+      "group_by": [],
+      "filters": []
+    },
+    "source_competition": "00000028"
+  },
+  {
+    "id": "hld046",
+    "split": "test",
+    "file": "phone_plans.csv",
+    "question": "How much does Kayak charge for an additional minute?",
+    "expected": 0.99,
+    "status": "answered",
+    "category": "filtered",
+    "oracle_plan": {
+      "operation": "max",
+      "column": "Additional minutes ($ per minute)",
+      "group_by": [],
+      "filters": [
+        {
+          "column": "Carrier",
+          "op": "eq",
+          "value": "Kayak"
+        }
+      ]
+    },
+    "source_competition": "00000028"
+  },
+  {
+    "id": "hld047",
+    "split": "test",
+    "file": "phone_plans.csv",
+    "question": "Which plan should I get?",
+    "expected": null,
+    "status": "clarify",
+    "category": "vague",
+    "oracle_plan": null,
+    "source_competition": "00000028"
+  },
+  {
+    "id": "hld048",
+    "split": "test",
+    "file": "phone_plans.csv",
+    "question": "How good is the network coverage on Bike?",
+    "expected": null,
+    "status": "clarify",
+    "category": "missing_data",
+    "oracle_plan": null,
+    "source_competition": "00000028"
+  },
+  {
+    "id": "hld049",
+    "split": "test",
+    "file": "capex.csv",
+    "question": "What is the total capital expenditure on Class C?",
+    "expected": 1030,
+    "status": "answered",
+    "category": "filtered",
+    "oracle_plan": {
+      "operation": "sum",
+      "column": "Capex ($m)",
+      "group_by": [],
+      "filters": [
+        {
+          "column": "Class",
+          "op": "eq",
+          "value": "Class C"
+        }
+      ]
+    },
+    "source_competition": "00000020"
+  },
+  {
+    "id": "hld050",
+    "split": "test",
+    "file": "capex.csv",
+    "question": "What's the average yearly spend for each class?",
+    "expected": [
+      {
+        "Class": "Class A",
+        "value": 44.0
+      },
+      {
+        "Class": "Class B",
+        "value": 52.5
+      },
+      {
+        "Class": "Class C",
+        "value": 51.5
+      },
+      {
+        "Class": "Class D",
+        "value": 40.0
+      },
+      {
+        "Class": "Class E",
+        "value": 25.0
+      }
+    ],
+    "status": "answered",
+    "category": "grouped",
+    "oracle_plan": {
+      "operation": "mean",
+      "column": "Capex ($m)",
+      "group_by": [
+        "Class"
+      ],
+      "filters": []
+    },
+    "source_competition": "00000020"
+  },
+  {
+    "id": "hld051",
+    "split": "test",
+    "file": "capex.csv",
+    "question": "In how many years did Class D have no spending at all?",
+    "expected": 16,
+    "status": "answered",
+    "category": "filtered",
+    "oracle_plan": {
+      "operation": "count",
+      "column": null,
+      "group_by": [],
+      "filters": [
+        {
+          "column": "Class",
+          "op": "eq",
+          "value": "Class D"
+        },
+        {
+          "column": "Capex ($m)",
+          "op": "eq",
+          "value": 0
+        }
+      ]
+    },
+    "source_competition": "00000020"
+  },
+  {
+    "id": "hld052",
+    "split": "test",
+    "file": "capex.csv",
+    "question": "What was the highest annual spend on Class E?",
+    "expected": 30,
+    "status": "answered",
+    "category": "filtered",
+    "oracle_plan": {
+      "operation": "max",
+      "column": "Capex ($m)",
+      "group_by": [],
+      "filters": [
+        {
+          "column": "Class",
+          "op": "eq",
+          "value": "Class E"
+        }
+      ]
+    },
+    "source_competition": "00000020"
+  },
+  {
+    "id": "hld053",
+    "split": "test",
+    "file": "capex.csv",
+    "question": "Was the spending too high?",
+    "expected": null,
+    "status": "clarify",
+    "category": "vague",
+    "oracle_plan": null,
+    "source_competition": "00000020"
+  },
+  {
+    "id": "hld054",
+    "split": "test",
+    "file": "capex.csv",
+    "question": "How far over budget was Class A?",
+    "expected": null,
+    "status": "clarify",
+    "category": "missing_data",
+    "oracle_plan": null,
+    "source_competition": "00000020"
+  },
+  {
+    "id": "hld055",
+    "split": "test",
+    "file": "poker.csv",
+    "question": "How many hands were played?",
+    "expected": 146,
+    "status": "answered",
+    "category": "simple",
+    "oracle_plan": {
+      "operation": "count",
+      "column": null,
+      "group_by": [],
+      "filters": []
+    },
+    "source_competition": "00000040"
+  },
+  {
+    "id": "hld056",
+    "split": "test",
+    "file": "poker.csv",
+    "question": "What's the average Score1 when the winner was 2?",
+    "expected": 2.76271186440678,
+    "status": "answered",
+    "category": "filtered",
+    "oracle_plan": {
+      "operation": "mean",
+      "column": "Score1",
+      "group_by": [],
+      "filters": [
+        {
+          "column": "Winner",
+          "op": "eq",
+          "value": 2
+        }
+      ]
+    },
+    "source_competition": "00000040"
+  },
+  {
+    "id": "hld057",
+    "split": "test",
+    "file": "poker.csv",
+    "question": "How many hands ended in a dead heat, marked DH?",
+    "expected": 28,
+    "status": "answered",
+    "category": "filtered",
+    "oracle_plan": {
+      "operation": "count",
+      "column": null,
+      "group_by": [],
+      "filters": [
+        {
+          "column": "Tie/DH",
+          "op": "eq",
+          "value": "DH"
+        }
+      ]
+    },
+    "source_competition": "00000040"
+  },
+  {
+    "id": "hld058",
+    "split": "test",
+    "file": "poker.csv",
+    "question": "How many hands are there for each value of Winner?",
+    "expected": [
+      {
+        "Winner": 0,
+        "value": 28
+      },
+      {
+        "Winner": 1,
+        "value": 59
+      },
+      {
+        "Winner": 2,
+        "value": 59
+      }
+    ],
+    "status": "answered",
+    "category": "grouped",
+    "oracle_plan": {
+      "operation": "count",
+      "column": null,
+      "group_by": [
+        "Winner"
+      ],
+      "filters": []
+    },
+    "source_competition": "00000040"
+  },
+  {
+    "id": "hld059",
+    "split": "test",
+    "file": "poker.csv",
+    "question": "Show me the interesting hands.",
+    "expected": null,
+    "status": "clarify",
+    "category": "vague",
+    "oracle_plan": null,
+    "source_competition": "00000040"
+  },
+  {
+    "id": "hld060",
+    "split": "test",
+    "file": "poker.csv",
+    "question": "How much money did player 1 win?",
+    "expected": null,
+    "status": "clarify",
+    "category": "missing_data",
+    "oracle_plan": null,
+    "source_competition": "00000040"
+  }
+]

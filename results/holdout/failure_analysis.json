@@ -1,0 +1,45 @@
+{
+  "source": "results/holdout/E3.json",
+  "failed_runs": 30,
+  "of_runs": 180,
+  "categories": {
+    "critic_false_rejection": {
+      "runs": 24,
+      "tasks": [
+        "hld001",
+        "hld007",
+        "hld015",
+        "hld037",
+        "hld038",
+        "hld039",
+        "hld050",
+        "hld051"
+      ],
+      "statuses": {
+        "clarify": 12,
+        "abstained": 11,
+        "error": 1
+      }
+    },
+    "condition_not_expressible_in_contract": {
+      "runs": 3,
+      "tasks": [
+        "hld044"
+      ],
+      "statuses": {
+        "error": 1,
+        "clarify": 2
+      }
+    },
+    "unneeded_planner_clarification": {
+      "runs": 3,
+      "tasks": [
+        "hld046"
+      ],
+      "statuses": {
+        "clarify": 3
+      }
+    }
+  },
+  "note": "Categories assigned by inspecting the traces (verifier reasons and planner outputs). Two runs (hld007 repeat 1, hld044 repeat 0) ended in invalid JSON from the model during a repair turn."
+}

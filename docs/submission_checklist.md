@@ -2,12 +2,12 @@
 
 ## Files to upload to Google Classroom
 
-Replace `<ProjectCode>` with the assigned code before uploading:
+Project code: DP-01. File names below use it:
 
-1. `Phase2_<ProjectCode>_22I-1296_Paper.pdf` - the final student-written 8-10 page paper.
-2. `Phase2_<ProjectCode>_22I-1296_Similarity.pdf` - the official Turnitin similarity report generated from that exact PDF.
-3. `Phase2_<ProjectCode>_22I-1296_AIReport.pdf` - the official Turnitin AI-writing report generated from the same PDF.
-4. `Phase2_<ProjectCode>_22I-1296_Paper_Source.zip` - the final LaTeX/Overleaf source and bibliography.
+1. `Phase2_DP-01_22I-1296_Paper.pdf` - the final student-written 8-10 page paper.
+2. `Phase2_DP-01_22I-1296_Similarity.pdf` - the official Turnitin similarity report generated from that exact PDF.
+3. `Phase2_DP-01_22I-1296_AIReport.pdf` - the official Turnitin AI-writing report generated from the same PDF.
+4. `Phase2_DP-01_22I-1296_Paper_Source.zip` - the final LaTeX/Overleaf source and bibliography.
 
 Also paste these links into the submission:
 
@@ -39,5 +39,9 @@ Also paste these links into the submission:
 - [ ] Compile and inspect final paper PDF; make source ZIP.
 - [ ] Generate Turnitin similarity report from the final paper.
 - [ ] Generate Turnitin AI-writing report from the same final paper.
-- [x] Create/push `phase2-final` tag after final repository review.
+- [ ] Push the December changes to GitHub and move or recreate the `phase2-final` tag on that commit (the existing tag points to older code).
 - [ ] Submit named files, repository URL and release/tag URL in Classroom.
+- [ ] Remove the stale copies of `core.py`, `web.py` and `__init__.py` at the repository root; the real package is `dataproof/`.
+- [ ] Review the 60 held-out questions (`docs/question_review.csv`) and confirm the labels.
+- [ ] Address, or state in the README, the Phase 1 supervisor feedback.
+- [ ] AI draft for study: `paper/ai_draft/` (instructor permission given on 2026-12-15). Rewrite before submission.

@@ -1,5 +1,12 @@
 # Phase 2 evidence pack
 
+Updated 2026-12-14. Where this section and the older text below disagree, use this section.
+
+- `table_03` and `table_04` of the first set are identical: 54 distinct tasks of 63, 45 of the 54 evaluated, 27 of the 36 reserved. Report results without the duplicate (numbers in README).
+- The 36 reserved tasks were not untouched. The held-out set is `data/dsbench_holdout` (60 tasks, 10 tables), results in `results/holdout/`.
+- E2 is now measured with a DSBench-style code-writing agent. The published 34.12% is context only.
+- Never cite files in `results/final/invalid_rate_limited/`.
+
 Use this as a source ledger while writing the paper in your own words. Do not copy it as the submitted paper.
 
 ## Dataset and split

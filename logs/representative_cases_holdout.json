@@ -1,0 +1,389 @@
+{
+  "source": "results/holdout/E3.json, repeat 0",
+  "successes": [
+    {
+      "id": "hld003",
+      "question": "On how many days did Chicago's low drop under 32 degrees?",
+      "expected_status": "answered",
+      "expected": 113,
+      "outcome": "answered",
+      "answer": 113,
+      "correct": true,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 2.97,
+          "rows": 6570,
+          "columns": [
+            "City Index",
+            "City",
+            "DATE",
+            "Rain (mm)",
+            "TMIN (F)",
+            "TMAX (F)"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 3.06,
+          "plan": {
+            "operation": "count",
+            "column": null,
+            "filters": [
+              {
+                "column": "City",
+                "op": "eq",
+                "value": "Chicago"
+              },
+              {
+                "column": "TMIN (F)",
+                "op": "lt",
+                "value": 32
+              }
+            ],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": null
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 3.08,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 4.31,
+          "output": {
+            "value": 113,
+            "rows_used": 113,
+            "input_rows": 6570
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 14.91,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "sql_value_match": true,
+              "sql_rows_match": true,
+              "source_columns": [
+                "City",
+                "TMIN (F)"
+              ],
+              "semantic_issues": []
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 14.92,
+          "value": 113
+        }
+      ]
+    },
+    {
+      "id": "hld005",
+      "question": "Which city has the best weather?",
+      "expected_status": "clarify",
+      "expected": null,
+      "outcome": "clarify",
+      "answer": "What metric defines best weather (e.g., lowest average temperature, lowest rainfall, etc.)?",
+      "correct": true,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 2.93,
+          "rows": 6570,
+          "columns": [
+            "City Index",
+            "City",
+            "DATE",
+            "Rain (mm)",
+            "TMIN (F)",
+            "TMAX (F)"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 3.03,
+          "plan": {
+            "operation": null,
+            "column": null,
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": "What metric defines best weather (e.g., lowest average temperature, lowest rainfall, etc.)?"
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "clarify",
+          "elapsed_ms": 3.03,
+          "question": "What metric defines best weather (e.g., lowest average temperature, lowest rainfall, etc.)?"
+        }
+      ]
+    },
+    {
+      "id": "hld049",
+      "question": "What is the total capital expenditure on Class C?",
+      "expected_status": "answered",
+      "expected": 1030,
+      "outcome": "answered",
+      "answer": 1030,
+      "correct": true,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 0.62,
+          "rows": 100,
+          "columns": [
+            "Class",
+            "Year",
+            "Capex ($m)"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 0.68,
+          "plan": {
+            "operation": "sum",
+            "column": "Capex ($m)",
+            "filters": [
+              {
+                "column": "Class",
+                "op": "eq",
+                "value": "Class C"
+              }
+            ],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 0.7,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1.14,
+          "output": {
+            "value": 1030,
+            "rows_used": 20,
+            "input_rows": 100
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 2.13,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "sql_value_match": true,
+              "sql_rows_match": true,
+              "source_columns": [
+                "Capex ($m)",
+                "Class"
+              ],
+              "semantic_issues": []
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2.14,
+          "value": 1030
+        }
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "id": "hld015",
+      "question": "How many different venues hosted a game?",
+      "expected_status": "answered",
+      "expected": 12,
+      "outcome": "abstained",
+      "answer": "Independent verification failed: The question asks for 'count' but the contract uses 'nunique'.",
+      "correct": false,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 1.27,
+          "rows": 67,
+          "columns": [
+            "Team A",
+            "Team B",
+            "Date",
+            "Location",
+            "Round",
+            "Knockout Stage"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1.33,
+          "plan": {
+            "operation": "nunique",
+            "column": "Location",
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 1.34,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1.46,
+          "output": {
+            "value": 12,
+            "rows_used": 67,
+            "input_rows": 67
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 2.57,
+          "verdict": {
+            "passed": false,
+            "checks": {
+              "plan_valid": true,
+              "sql_value_match": true,
+              "sql_rows_match": true,
+              "source_columns": [
+                "Location"
+              ],
+              "semantic_issues": [
+                "The question asks for 'count' but the contract uses 'nunique'."
+              ]
+            },
+            "reason": "The question asks for 'count' but the contract uses 'nunique'."
+          }
+        },
+        {
+          "state": "repair",
+          "elapsed_ms": 2.58,
+          "attempt": 1,
+          "reason": "Independent verification failed: The question asks for 'count' but the contract uses 'nunique'."
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 2.64,
+          "plan": {
+            "operation": "nunique",
+            "column": "Location",
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq",
+          "repair": 1
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 2.65,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2.78,
+          "output": {
+            "value": 12,
+            "rows_used": 67,
+            "input_rows": 67
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 3.91,
+          "verdict": {
+            "passed": false,
+            "checks": {
+              "plan_valid": true,
+              "sql_value_match": true,
+              "sql_rows_match": true,
+              "source_columns": [
+                "Location"
+              ],
+              "semantic_issues": [
+                "The question asks for 'count' but the contract uses 'nunique'."
+              ]
+            },
+            "reason": "The question asks for 'count' but the contract uses 'nunique'."
+          }
+        },
+        {
+          "state": "abstain",
+          "elapsed_ms": 3.92,
+          "reason": "Independent verification failed: The question asks for 'count' but the contract uses 'nunique'."
+        }
+      ],
+      "category": "critic_false_rejection"
+    },
+    {
+      "id": "hld046",
+      "question": "How much does Kayak charge for an additional minute?",
+      "expected_status": "answered",
+      "expected": 0.99,
+      "outcome": "clarify",
+      "answer": "Could you provide the row for Kayak or confirm that it exists in the dataset?",
+      "correct": false,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 2.04,
+          "rows": 6,
+          "columns": [
+            "Carrier",
+            "Cost per month ($)",
+            "Included minutes",
+            "Included text messages",
+            "Do text messages carry forward to the next month?",
+            "Included data",
+            "Additional minutes ($ per minute)",
+            "Additional text messages ($ per text message)",
+            "Additional data pack ($ per pack)",
+            "Additional data (MB per pack)"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 2.11,
+          "plan": {
+            "operation": null,
+            "column": null,
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": "Could you provide the row for Kayak or confirm that it exists in the dataset?"
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "clarify",
+          "elapsed_ms": 2.11,
+          "question": "Could you provide the row for Kayak or confirm that it exists in the dataset?"
+        }
+      ],
+      "category": "unneeded_planner_clarification"
+    }
+  ]
+}

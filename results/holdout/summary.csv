@@ -1,0 +1,10 @@
+configuration,tasks,repeats,accuracy_mean,accuracy_sd,answerable_accuracy,wrong_answer_rate,needless_refusal_rate,unsafe_answer_rate,latency_ms_median,tokens_total,llm_calls_total,tool_calls_total,repairs_total,clarify,abstained,errors
+E1,60,3,0.0333,0.0,0.05,0.45,0,0.05,1.1,0,0,63,0,0,0,117
+E2_codegen_clarify_unanswerable,20,3,0.8667,0.0289,,,,0.1333,756.3,41688,60,8,0,52,0,0
+E2_codegen_clarify,60,3,0.95,0.0,0.9917,0,0.0083,0.1333,1513.9,122347,180,127,0,53,0,0
+E3,60,3,0.8333,0.0,0.75,0,0.2333,0,786.9,162216,207,127,29,77,11,2
+E5_no_contract,60,3,0.85,0.0,0.8,0,0.2,0.05,806.9,158208,211,134,31,74,7,0
+E5_no_verifier,60,3,0.9278,0.0096,0.9167,0.025,0.05,0.05,754.5,135457,182,116,3,63,0,1
+E5_same_engine_verifier,60,3,0.9278,0.0096,0.9167,0.025,0.05,0.05,754.5,135457,182,116,3,63,0,1
+E5_no_abstention,60,3,0.5,0.0,0.75,0,0,0,784.9,162216,207,127,29,0,0,90
+E5_no_repair,60,3,0.8333,0.0,0.75,0,0.25,0,754.7,132139,180,116,0,61,29,0

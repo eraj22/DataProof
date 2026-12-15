@@ -1,0 +1,5702 @@
+{
+  "manifest": "data/dsbench_derived/manifest.json",
+  "mode": "E3_v1",
+  "split": [
+    "test"
+  ],
+  "rows": [
+    {
+      "id": "dsd019",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 674.65,
+      "tokens": 958,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 4.04,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 672.78,
+          "plan": {
+            "operation": "mean",
+            "column": "Voter ID",
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 672.87,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 673.87,
+          "output": {
+            "value": 540504.886,
+            "rows_used": 1000,
+            "input_rows": 1000
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 674.58,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 1000,
+              "source_columns": [
+                "Voter ID"
+              ]
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 674.6,
+          "value": 540504.886
+        }
+      ]
+    },
+    {
+      "id": "dsd020",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 392.53,
+      "tokens": 902,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.4,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 391.03,
+          "plan": {
+            "operation": "sum",
+            "column": "Voter ID",
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 391.11,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 391.9,
+          "output": {
+            "value": 540504886,
+            "rows_used": 1000,
+            "input_rows": 1000
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 392.46,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 1000,
+              "source_columns": [
+                "Voter ID"
+              ]
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 392.48,
+          "value": 540504886
+        }
+      ]
+    },
+    {
+      "id": "dsd021",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2831.94,
+      "tokens": 900,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.58,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 2830.43,
+          "plan": {
+            "operation": "max",
+            "column": "Age",
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 2830.51,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2831.32,
+          "output": {
+            "value": 70,
+            "rows_used": 1000,
+            "input_rows": 1000
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 2831.87,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 1000,
+              "source_columns": [
+                "Age"
+              ]
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2831.89,
+          "value": 70
+        }
+      ]
+    },
+    {
+      "id": "dsd022",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2933.81,
+      "tokens": 900,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 7.79,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 2931.95,
+          "plan": {
+            "operation": "min",
+            "column": "Age",
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 2932.08,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2933.1,
+          "output": {
+            "value": 18,
+            "rows_used": 1000,
+            "input_rows": 1000
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 2933.74,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 1000,
+              "source_columns": [
+                "Age"
+              ]
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2933.76,
+          "value": 18
+        }
+      ]
+    },
+    {
+      "id": "dsd023",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2794.92,
+      "tokens": 911,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.3,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 2792.08,
+          "plan": {
+            "operation": "median",
+            "column": "Voter ID",
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 2792.19,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2793.92,
+          "output": {
+            "value": 530036.5,
+            "rows_used": 1000,
+            "input_rows": 1000
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 2794.85,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 1000,
+              "source_columns": [
+                "Voter ID"
+              ]
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2794.87,
+          "value": 530036.5
+        }
+      ]
+    },
+    {
+      "id": "dsd024",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2999.85,
+      "tokens": 962,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 6.89,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 2999.3,
+          "plan": {
+            "operation": "count",
+            "column": null,
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 2999.33,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2999.63,
+          "output": {
+            "value": 1000,
+            "rows_used": 1000,
+            "input_rows": 1000
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 2999.81,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 1000,
+              "source_columns": []
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2999.82,
+          "value": 1000
+        }
+      ]
+    },
+    {
+      "id": "dsd025",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2555.25,
+      "tokens": 960,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 6.96,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 2551.05,
+          "plan": {
+            "operation": "sum",
+            "column": "Voter ID",
+            "filters": [
+              {
+                "column": "Age",
+                "op": "gt",
+                "value": 46.0
+              }
+            ],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 2551.14,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2553.59,
+          "output": {
+            "value": 263053142,
+            "rows_used": 490,
+            "input_rows": 1000
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 2555.2,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 490,
+              "source_columns": [
+                "Age",
+                "Voter ID"
+              ]
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2555.21,
+          "value": 263053142
+        }
+      ]
+    },
+    {
+      "id": "dsd026",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "clarify",
+      "correct": 1,
+      "latency_ms": 851.69,
+      "tokens": 1040,
+      "tool_calls": 0,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.54,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 851.61,
+          "plan": {
+            "operation": null,
+            "column": null,
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": "Which column's average would you like to calculate?"
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "clarify",
+          "elapsed_ms": 851.64,
+          "question": "Which column's average would you like to calculate?"
+        }
+      ]
+    },
+    {
+      "id": "dsd027",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51134.35,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.5,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51133.94,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd028",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 233808.18,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 13.14,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 233807.71,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd029",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 52132.06,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 10.66,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 52131.52,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd030",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51998.95,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 10.4,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51998.41,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd031",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 32523.67,
+      "tokens": 878,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.82,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 32521.15,
+          "plan": {
+            "operation": "min",
+            "column": "Age",
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 32521.29,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 32522.79,
+          "output": {
+            "value": 18,
+            "rows_used": 1000,
+            "input_rows": 1000
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 32523.58,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 1000,
+              "source_columns": [
+                "Age"
+              ]
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 32523.6,
+          "value": 18
+        }
+      ]
+    },
+    {
+      "id": "dsd032",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 561887.9,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.37,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 561887.32,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd033",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 7159.94,
+      "tokens": 994,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.99,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 7158.94,
+          "plan": {
+            "operation": "count",
+            "column": null,
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 7159.0,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 7159.54,
+          "output": {
+            "value": 1000,
+            "rows_used": 1000,
+            "input_rows": 1000
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 7159.88,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 1000,
+              "source_columns": []
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 7159.89,
+          "value": 1000
+        }
+      ]
+    },
+    {
+      "id": "dsd034",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 779.17,
+      "tokens": 960,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.02,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 774.45,
+          "plan": {
+            "operation": "sum",
+            "column": "Voter ID",
+            "filters": [
+              {
+                "column": "Age",
+                "op": "gt",
+                "value": 46.0
+              }
+            ],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 774.55,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 777.22,
+          "output": {
+            "value": 263053142,
+            "rows_used": 490,
+            "input_rows": 1000
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 779.1,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 490,
+              "source_columns": [
+                "Age",
+                "Voter ID"
+              ]
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 779.11,
+          "value": 263053142
+        }
+      ]
+    },
+    {
+      "id": "dsd035",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 53057.25,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 10.79,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 53056.58,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd036",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51768.82,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 10.95,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51768.29,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd037",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 93143.78,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.62,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 93143.54,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd038",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51502.63,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 15.09,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51501.97,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd039",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51539.69,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 12.25,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51539.22,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd040",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51573.61,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 12.18,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51573.0,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd041",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51027.07,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 12.33,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51026.55,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd042",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 59549.73,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.92,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 59549.15,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd043",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51334.51,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 12.84,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51334.03,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd044",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51537.44,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 12.36,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51536.24,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd045",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51083.14,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 12.99,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51082.63,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd046",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 603.25,
+      "tokens": 638,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 4.55,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 601.84,
+          "plan": {
+            "operation": "mean",
+            "column": "Number of Small systems installed",
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 601.92,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 602.68,
+          "output": {
+            "value": 68.25,
+            "rows_used": 24,
+            "input_rows": 24
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 603.19,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 24,
+              "source_columns": [
+                "Number of Small systems installed"
+              ]
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 603.21,
+          "value": 68.25
+        }
+      ]
+    },
+    {
+      "id": "dsd047",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 3879.46,
+      "tokens": 656,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 4.28,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 3878.17,
+          "plan": {
+            "operation": "sum",
+            "column": "Number of Small systems installed",
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 3878.3,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 3878.94,
+          "output": {
+            "value": 1638,
+            "rows_used": 24,
+            "input_rows": 24
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 3879.4,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 24,
+              "source_columns": [
+                "Number of Small systems installed"
+              ]
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 3879.41,
+          "value": 1638
+        }
+      ]
+    },
+    {
+      "id": "dsd048",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51013.92,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 4.08,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51013.49,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd049",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 62062.75,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 4.7,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 62062.6,
+          "reason": "Groq request failed after retries: <urlopen error [Errno 11001] getaddrinfo failed>"
+        }
+      ]
+    },
+    {
+      "id": "dsd050",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 3564.24,
+      "tokens": 640,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 2.45,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 3562.06,
+          "plan": {
+            "operation": "median",
+            "column": "Number of Small systems installed",
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 3562.15,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 3563.41,
+          "output": {
+            "value": 71.0,
+            "rows_used": 24,
+            "input_rows": 24
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 3564.19,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 24,
+              "source_columns": [
+                "Number of Small systems installed"
+              ]
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 3564.21,
+          "value": 71.0
+        }
+      ]
+    },
+    {
+      "id": "dsd051",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51370.17,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 4.37,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51369.65,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd052",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51235.53,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 1.98,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51234.98,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd053",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51130.34,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 5.06,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51129.8,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd054",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 0,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 79636.4,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 3.96,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 79636.0,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd019",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 52109.49,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.37,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 52108.99,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd020",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51218.95,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.37,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51218.39,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd021",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51447.99,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 10.98,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51447.36,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd022",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 53802.61,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.15,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 53802.09,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd023",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51118.63,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.76,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51118.11,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd024",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 57492.8,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.71,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 57492.46,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd025",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 112040.9,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.22,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 112040.69,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd026",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "clarify",
+      "correct": 1,
+      "latency_ms": 1059.28,
+      "tokens": 1003,
+      "tool_calls": 0,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 16.87,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1059.19,
+          "plan": {
+            "operation": null,
+            "column": null,
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": "Which column's average would you like to compute?"
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "clarify",
+          "elapsed_ms": 1059.22,
+          "question": "Which column's average would you like to compute?"
+        }
+      ]
+    },
+    {
+      "id": "dsd027",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "clarify",
+      "correct": 1,
+      "latency_ms": 8439.5,
+      "tokens": 1305,
+      "tool_calls": 0,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 10.55,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 8439.42,
+          "plan": {
+            "operation": null,
+            "column": null,
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": "Which variable or aspect of the dataset would you like to examine for changes?"
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "clarify",
+          "elapsed_ms": 8439.45,
+          "question": "Which variable or aspect of the dataset would you like to examine for changes?"
+        }
+      ]
+    },
+    {
+      "id": "dsd028",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 52151.87,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.03,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 52151.18,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd029",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 60885.76,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 13.18,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 60885.19,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd030",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51155.04,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.98,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51154.59,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd031",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 167576.51,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 12.0,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 167575.9,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd032",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51270.75,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.96,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51270.25,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd033",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51483.21,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 12.22,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51482.62,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd034",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 166057.07,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 10.85,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 166057.0,
+          "reason": "Groq request failed after retries: <urlopen error [Errno 11001] getaddrinfo failed>"
+        }
+      ]
+    },
+    {
+      "id": "dsd035",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "clarify",
+      "correct": 1,
+      "latency_ms": 876.82,
+      "tokens": 1040,
+      "tool_calls": 0,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 4.04,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 876.78,
+          "plan": {
+            "operation": null,
+            "column": null,
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": "Which column's average would you like to calculate?"
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "clarify",
+          "elapsed_ms": 876.79,
+          "question": "Which column's average would you like to calculate?"
+        }
+      ]
+    },
+    {
+      "id": "dsd036",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "clarify",
+      "correct": 1,
+      "latency_ms": 1070.75,
+      "tokens": 1305,
+      "tool_calls": 0,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 12.06,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1070.65,
+          "plan": {
+            "operation": null,
+            "column": null,
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": "Which variable or aspect of the dataset would you like to examine for changes?"
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "clarify",
+          "elapsed_ms": 1070.68,
+          "question": "Which variable or aspect of the dataset would you like to examine for changes?"
+        }
+      ]
+    },
+    {
+      "id": "dsd037",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51886.16,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 12.13,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51885.59,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd038",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 52232.35,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 12.9,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 52231.84,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd039",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 52609.89,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.83,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 52609.5,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd040",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 113042.92,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.19,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 113042.36,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd041",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 50988.51,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.78,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 50987.92,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd042",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51180.15,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 12.14,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51179.53,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd043",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51321.86,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 12.46,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51321.52,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd044",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51279.02,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 15.08,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51278.43,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd045",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "clarify",
+      "correct": 1,
+      "latency_ms": 52091.35,
+      "tokens": 1422,
+      "tool_calls": 0,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 8.52,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 52091.25,
+          "plan": {
+            "operation": null,
+            "column": null,
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": "Which change in the dataset are you referring to?"
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "clarify",
+          "elapsed_ms": 52091.28,
+          "question": "Which change in the dataset are you referring to?"
+        }
+      ]
+    },
+    {
+      "id": "dsd046",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51021.2,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 2.5,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51020.66,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd047",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51299.93,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 3.53,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51299.37,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd048",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51021.01,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 4.59,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51020.52,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd049",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51283.83,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 4.51,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51283.44,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd050",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 116943.07,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 4.74,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 116942.51,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd051",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51503.38,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 4.36,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51502.85,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd052",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2984.6,
+      "tokens": 744,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 4.56,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 2972.83,
+          "plan": {
+            "operation": "sum",
+            "column": "Number of Small systems installed",
+            "filters": [
+              {
+                "column": "Number of Large systems installed",
+                "op": "gt",
+                "value": 55.5
+              }
+            ],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 2973.13,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2982.5,
+          "output": {
+            "value": 996,
+            "rows_used": 12,
+            "input_rows": 24
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 2984.53,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 12,
+              "source_columns": [
+                "Number of Large systems installed",
+                "Number of Small systems installed"
+              ]
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2984.55,
+          "value": 996
+        }
+      ]
+    },
+    {
+      "id": "dsd053",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51776.02,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 4.39,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51775.43,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd054",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 1,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 52114.5,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 4.36,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 52114.11,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd019",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2233640.31,
+      "tokens": 958,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 13.54,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 2233637.59,
+          "plan": {
+            "operation": "mean",
+            "column": "Voter ID",
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 2233637.68,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2233639.64,
+          "output": {
+            "value": 540504.886,
+            "rows_used": 1000,
+            "input_rows": 1000
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 2233640.25,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 1000,
+              "source_columns": [
+                "Voter ID"
+              ]
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2233640.26,
+          "value": 540504.886
+        }
+      ]
+    },
+    {
+      "id": "dsd020",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 1679.82,
+      "tokens": 902,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 15.37,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1679.25,
+          "plan": {
+            "operation": "sum",
+            "column": "Voter ID",
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 1679.28,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 1679.61,
+          "output": {
+            "value": 540504886,
+            "rows_used": 1000,
+            "input_rows": 1000
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 1679.79,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 1000,
+              "source_columns": [
+                "Voter ID"
+              ]
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 1679.8,
+          "value": 540504886
+        }
+      ]
+    },
+    {
+      "id": "dsd021",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 664.88,
+      "tokens": 900,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 14.41,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 662.91,
+          "plan": {
+            "operation": "max",
+            "column": "Age",
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 663.0,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 664.08,
+          "output": {
+            "value": 70,
+            "rows_used": 1000,
+            "input_rows": 1000
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 664.8,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 1000,
+              "source_columns": [
+                "Age"
+              ]
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 664.82,
+          "value": 70
+        }
+      ]
+    },
+    {
+      "id": "dsd022",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 803.24,
+      "tokens": 900,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 13.02,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 802.25,
+          "plan": {
+            "operation": "min",
+            "column": "Age",
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 802.3,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 802.81,
+          "output": {
+            "value": 18,
+            "rows_used": 1000,
+            "input_rows": 1000
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 803.18,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 1000,
+              "source_columns": [
+                "Age"
+              ]
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 803.19,
+          "value": 18
+        }
+      ]
+    },
+    {
+      "id": "dsd023",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 604.2,
+      "tokens": 911,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 17.92,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 593.76,
+          "plan": {
+            "operation": "median",
+            "column": "Voter ID",
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 593.89,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 602.37,
+          "output": {
+            "value": 530036.5,
+            "rows_used": 1000,
+            "input_rows": 1000
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 604.12,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 1000,
+              "source_columns": [
+                "Voter ID"
+              ]
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 604.14,
+          "value": 530036.5
+        }
+      ]
+    },
+    {
+      "id": "dsd024",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 2327.94,
+      "tokens": 962,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.09,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 2326.8,
+          "plan": {
+            "operation": "count",
+            "column": null,
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 2326.85,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 2327.48,
+          "output": {
+            "value": 1000,
+            "rows_used": 1000,
+            "input_rows": 1000
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 2327.89,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 1000,
+              "source_columns": []
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 2327.9,
+          "value": 1000
+        }
+      ]
+    },
+    {
+      "id": "dsd025",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 59400.02,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 27.74,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 59399.58,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd026",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "clarify",
+      "correct": 1,
+      "latency_ms": 2704066.86,
+      "tokens": 1005,
+      "tool_calls": 0,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 15.71,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 2704066.8,
+          "plan": {
+            "operation": null,
+            "column": null,
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": "Which column's average would you like to compute?"
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "clarify",
+          "elapsed_ms": 2704066.81,
+          "question": "Which column's average would you like to compute?"
+        }
+      ]
+    },
+    {
+      "id": "dsd027",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "clarify",
+      "correct": 1,
+      "latency_ms": 1067.57,
+      "tokens": 1282,
+      "tool_calls": 0,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.38,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 1067.52,
+          "plan": {
+            "operation": null,
+            "column": null,
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": "What specific change are you interested in? For example, changes in color counts, voter demographics, or time periods?"
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "clarify",
+          "elapsed_ms": 1067.54,
+          "question": "What specific change are you interested in? For example, changes in color counts, voter demographics, or time periods?"
+        }
+      ]
+    },
+    {
+      "id": "dsd028",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 747.12,
+      "tokens": 958,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 13.24,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 746.16,
+          "plan": {
+            "operation": "mean",
+            "column": "Voter ID",
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 746.21,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 746.75,
+          "output": {
+            "value": 540504.886,
+            "rows_used": 1000,
+            "input_rows": 1000
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 747.08,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 1000,
+              "source_columns": [
+                "Voter ID"
+              ]
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 747.09,
+          "value": 540504.886
+        }
+      ]
+    },
+    {
+      "id": "dsd029",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 593.08,
+      "tokens": 902,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.56,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 591.53,
+          "plan": {
+            "operation": "sum",
+            "column": "Voter ID",
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 591.6,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 592.47,
+          "output": {
+            "value": 540504886,
+            "rows_used": 1000,
+            "input_rows": 1000
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 593.02,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 1000,
+              "source_columns": [
+                "Voter ID"
+              ]
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 593.03,
+          "value": 540504886
+        }
+      ]
+    },
+    {
+      "id": "dsd030",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 602.51,
+      "tokens": 900,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 9.02,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 600.74,
+          "plan": {
+            "operation": "max",
+            "column": "Age",
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 600.82,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 601.7,
+          "output": {
+            "value": 70,
+            "rows_used": 1000,
+            "input_rows": 1000
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 602.45,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 1000,
+              "source_columns": [
+                "Age"
+              ]
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 602.46,
+          "value": 70
+        }
+      ]
+    },
+    {
+      "id": "dsd031",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 705.67,
+      "tokens": 878,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 6.15,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 704.42,
+          "plan": {
+            "operation": "min",
+            "column": "Age",
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 704.49,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 705.17,
+          "output": {
+            "value": 18,
+            "rows_used": 1000,
+            "input_rows": 1000
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 705.62,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 1000,
+              "source_columns": [
+                "Age"
+              ]
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 705.63,
+          "value": 18
+        }
+      ]
+    },
+    {
+      "id": "dsd032",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 68977.53,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 6.98,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 68977.39,
+          "reason": "Groq request failed after retries: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+        }
+      ]
+    },
+    {
+      "id": "dsd033",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 15379.56,
+      "tokens": 962,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 10.15,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 15378.69,
+          "plan": {
+            "operation": "count",
+            "column": null,
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 15378.74,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 15379.22,
+          "output": {
+            "value": 1000,
+            "rows_used": 1000,
+            "input_rows": 1000
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 15379.51,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 1000,
+              "source_columns": []
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 15379.52,
+          "value": 1000
+        }
+      ]
+    },
+    {
+      "id": "dsd034",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51010.84,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 7.39,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51010.35,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd035",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 143342.09,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 10.18,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 143341.8,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd036",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51047.38,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 16.01,
+          "rows": 1000,
+          "columns": [
+            "District",
+            "Start",
+            "End",
+            "column_6",
+            "Voter ID",
+            "Age",
+            "District Code",
+            "column_10",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Brown",
+            "Black"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51046.85,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd037",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51398.47,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 13.13,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51397.84,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd038",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51297.94,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.16,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51297.35,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd039",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 437886.98,
+      "tokens": 1140,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.98,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 437886.29,
+          "plan": {
+            "operation": "max",
+            "column": "187.2",
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 437886.33,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 437886.78,
+          "output": {
+            "value": 648.96,
+            "rows_used": 24,
+            "input_rows": 24
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 437886.95,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 24,
+              "source_columns": [
+                "187.2"
+              ]
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 437886.95,
+          "value": 648.96
+        }
+      ]
+    },
+    {
+      "id": "dsd040",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51072.24,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 13.27,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51071.57,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd041",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 51465.79,
+      "tokens": 1208,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.35,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 51464.35,
+          "plan": {
+            "operation": "median",
+            "column": "180.0",
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 51464.41,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 51465.3,
+          "output": {
+            "value": 0.5,
+            "rows_used": 24,
+            "input_rows": 24
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 51465.74,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 24,
+              "source_columns": [
+                "180.0"
+              ]
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 51465.75,
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "id": "dsd042",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51074.79,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.65,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51074.3,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd043",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51022.57,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 12.67,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51021.99,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd044",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 52004.66,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 12.03,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 52004.18,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd045",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 52098.86,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 11.9,
+          "rows": 24,
+          "columns": [
+            "180.0",
+            "187.2",
+            "194.688",
+            "200.52864",
+            "206.5444992",
+            "212.740834176",
+            "219.12305920128",
+            "225.6967509773184",
+            "232.467653506638",
+            "239.4416831118371",
+            "246.6249336051923",
+            "254.023681613348",
+            "261.6443920617485",
+            "269.4937238236009",
+            "277.578535538309"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 52098.33,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd046",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 52122.8,
+      "tokens": 638,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 4.54,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 52121.1,
+          "plan": {
+            "operation": "mean",
+            "column": "Number of Small systems installed",
+            "filters": [],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 52121.21,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 52122.23,
+          "output": {
+            "value": 68.25,
+            "rows_used": 24,
+            "input_rows": 24
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 52122.74,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 24,
+              "source_columns": [
+                "Number of Small systems installed"
+              ]
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 52122.75,
+          "value": 68.25
+        }
+      ]
+    },
+    {
+      "id": "dsd047",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51008.31,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 4.71,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51007.8,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd048",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51155.58,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 4.94,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51154.98,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd049",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51094.91,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 4.87,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51094.39,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd050",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 52327.13,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 4.38,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 52326.63,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd051",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51119.81,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 4.3,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51119.32,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd052",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "answered",
+      "correct": 1,
+      "latency_ms": 15328.51,
+      "tokens": 744,
+      "tool_calls": 1,
+      "llm_calls": 1,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 4.4,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "plan",
+          "elapsed_ms": 15322.61,
+          "plan": {
+            "operation": "sum",
+            "column": "Number of Small systems installed",
+            "filters": [
+              {
+                "column": "Number of Large systems installed",
+                "op": "gt",
+                "value": 55.5
+              }
+            ],
+            "group_by": [],
+            "assumptions": [],
+            "clarification": ""
+          },
+          "provider": "groq"
+        },
+        {
+          "state": "contract",
+          "elapsed_ms": 15322.76,
+          "valid": true,
+          "enabled": true
+        },
+        {
+          "state": "execute",
+          "elapsed_ms": 15326.41,
+          "output": {
+            "value": 996,
+            "rows_used": 12,
+            "input_rows": 24
+          }
+        },
+        {
+          "state": "verify",
+          "elapsed_ms": 15328.44,
+          "verdict": {
+            "passed": true,
+            "checks": {
+              "plan_valid": true,
+              "recomputed_value": true,
+              "rows_used": 12,
+              "source_columns": [
+                "Number of Large systems installed",
+                "Number of Small systems installed"
+              ]
+            }
+          }
+        },
+        {
+          "state": "answer",
+          "elapsed_ms": 15328.46,
+          "value": 996
+        }
+      ]
+    },
+    {
+      "id": "dsd053",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51083.53,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 4.86,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51083.07,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    },
+    {
+      "id": "dsd054",
+      "split": "test",
+      "mode": "E3_v1",
+      "repeat": 2,
+      "status": "error",
+      "correct": 0,
+      "latency_ms": 51017.82,
+      "tokens": 0,
+      "tool_calls": 0,
+      "llm_calls": 0,
+      "repairs": 0,
+      "trace": [
+        {
+          "state": "profile",
+          "elapsed_ms": 4.36,
+          "rows": 24,
+          "columns": [
+            "Month",
+            "Number of Small systems installed",
+            "Number of Large systems installed",
+            "1.00 AUD:USD.\n 1 AUD is equal to:",
+            "1.00 USD: AUD.\n1 USD is equal to:"
+          ]
+        },
+        {
+          "state": "error",
+          "elapsed_ms": 51017.27,
+          "reason": "Groq HTTP error 429: rate limit or service unavailable"
+        }
+      ]
+    }
+  ],
+  "accuracy_mean": 0.34259259259259256,
+  "accuracy_std": 0.15795113064103686
+}

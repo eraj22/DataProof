@@ -1,0 +1,1850 @@
+{
+  "fault_injection_split": "test",
+  "fault_injection": {
+    "clean": {
+      "v1_same_engine": {
+        "cases": 28,
+        "clean_acceptance": 1.0
+      },
+      "sql_only": {
+        "cases": 28,
+        "clean_acceptance": 1.0
+      },
+      "sql_plus_critic": {
+        "cases": 28,
+        "clean_acceptance": 1.0
+      }
+    },
+    "count_one_column": {
+      "v1_same_engine": {
+        "cases": 2,
+        "detection_rate": 0.0
+      },
+      "sql_only": {
+        "cases": 2,
+        "detection_rate": 0.0
+      },
+      "sql_plus_critic": {
+        "cases": 2,
+        "detection_rate": 1.0
+      }
+    },
+    "dropped_filter": {
+      "v1_same_engine": {
+        "cases": 4,
+        "detection_rate": 0.0
+      },
+      "sql_only": {
+        "cases": 4,
+        "detection_rate": 0.0
+      },
+      "sql_plus_critic": {
+        "cases": 4,
+        "detection_rate": 1.0
+      }
+    },
+    "value_corruption": {
+      "v1_same_engine": {
+        "cases": 28,
+        "detection_rate": 1.0
+      },
+      "sql_only": {
+        "cases": 28,
+        "detection_rate": 1.0
+      },
+      "sql_plus_critic": {
+        "cases": 28,
+        "detection_rate": 1.0
+      }
+    },
+    "wrong_column": {
+      "v1_same_engine": {
+        "cases": 23,
+        "detection_rate": 0.0
+      },
+      "sql_only": {
+        "cases": 23,
+        "detection_rate": 0.0
+      },
+      "sql_plus_critic": {
+        "cases": 23,
+        "detection_rate": 1.0
+      }
+    },
+    "wrong_operation": {
+      "v1_same_engine": {
+        "cases": 24,
+        "detection_rate": 0.0
+      },
+      "sql_only": {
+        "cases": 24,
+        "detection_rate": 0.0
+      },
+      "sql_plus_critic": {
+        "cases": 24,
+        "detection_rate": 1.0
+      }
+    }
+  },
+  "replay_source": "results/E3_dsbench_derived.json",
+  "replay": {
+    "test": {
+      "answered_runs": 84,
+      "wrong_answers": 0,
+      "wrong_answers_caught": 0,
+      "correct_answers": 84,
+      "correct_answers_falsely_rejected": 5
+    },
+    "validation": {
+      "answered_runs": 38,
+      "wrong_answers": 3,
+      "wrong_answers_caught": 3,
+      "correct_answers": 35,
+      "correct_answers_falsely_rejected": 0
+    }
+  },
+  "note": "Critic rules were written after the validation-split row-count failures; test-split numbers are the unbiased ones.",
+  "fault_injection_rows": [
+    {
+      "id": "dsd019",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "dsd019",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd019",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd019",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd020",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "dsd020",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd020",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd020",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd021",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "dsd021",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd021",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd021",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd022",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "dsd022",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd022",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd022",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd023",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "dsd023",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd023",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd023",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd024",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "dsd024",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd024",
+      "kind": "count_one_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd025",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "dsd025",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd025",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd025",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd025",
+      "kind": "dropped_filter",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd028",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "dsd028",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd028",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd028",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd029",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "dsd029",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd029",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd029",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd030",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "dsd030",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd030",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd030",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd031",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "dsd031",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd031",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd031",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd032",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "dsd032",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd032",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd032",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd033",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "dsd033",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd033",
+      "kind": "count_one_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd034",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "dsd034",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd034",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd034",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd034",
+      "kind": "dropped_filter",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd037",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "dsd037",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd037",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd037",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd038",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "dsd038",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd038",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd038",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd039",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "dsd039",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd039",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd039",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd040",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "dsd040",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd040",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd041",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "dsd041",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd041",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd041",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd042",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "dsd042",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd043",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "dsd043",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd043",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd043",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd043",
+      "kind": "dropped_filter",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd046",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "dsd046",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd046",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd046",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd047",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "dsd047",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd047",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd047",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd048",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "dsd048",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd048",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd048",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd049",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "dsd049",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd049",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd049",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd050",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "dsd050",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd050",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd050",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd051",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "dsd051",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd052",
+      "kind": "clean",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": true
+    },
+    {
+      "id": "dsd052",
+      "kind": "value_corruption",
+      "v1_same_engine": false,
+      "sql_only": false,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd052",
+      "kind": "wrong_column",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd052",
+      "kind": "wrong_operation",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    },
+    {
+      "id": "dsd052",
+      "kind": "dropped_filter",
+      "v1_same_engine": true,
+      "sql_only": true,
+      "sql_plus_critic": false
+    }
+  ],
+  "replay_rows": [
+    {
+      "id": "dsd010",
+      "split": "validation",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd011",
+      "split": "validation",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd012",
+      "split": "validation",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd013",
+      "split": "validation",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd014",
+      "split": "validation",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd015",
+      "split": "validation",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd019",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd020",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd021",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd022",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd023",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd024",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd025",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd028",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd029",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd030",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd031",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd032",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd033",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd034",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd037",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd038",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd039",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd040",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd041",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd042",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": false,
+      "reason": "The question asks for a row count, so the contract must use count with column null; counting one column skips its missing values."
+    },
+    {
+      "id": "dsd043",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd046",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd047",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd048",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd049",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd050",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd051",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": false,
+      "reason": "The question asks for a row count, so the contract must use count with column null; counting one column skips its missing values."
+    },
+    {
+      "id": "dsd052",
+      "split": "test",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd055",
+      "split": "validation",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd056",
+      "split": "validation",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd057",
+      "split": "validation",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd058",
+      "split": "validation",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd059",
+      "split": "validation",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd060",
+      "split": "validation",
+      "repeat": 0,
+      "correct": false,
+      "independent_passed": false,
+      "reason": "The question asks for a row count, so the contract must use count with column null; counting one column skips its missing values."
+    },
+    {
+      "id": "dsd061",
+      "split": "validation",
+      "repeat": 0,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd010",
+      "split": "validation",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd012",
+      "split": "validation",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd013",
+      "split": "validation",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd014",
+      "split": "validation",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd015",
+      "split": "validation",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd019",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd020",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd021",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd022",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd023",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd024",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd025",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd028",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd029",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd030",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd031",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd032",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd033",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd034",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd037",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd038",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd039",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd040",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd041",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd042",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd043",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd046",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd047",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd048",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd049",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd050",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd051",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": false,
+      "reason": "The question asks for a row count, so the contract must use count with column null; counting one column skips its missing values."
+    },
+    {
+      "id": "dsd052",
+      "split": "test",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd055",
+      "split": "validation",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd056",
+      "split": "validation",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd057",
+      "split": "validation",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd058",
+      "split": "validation",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd059",
+      "split": "validation",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd060",
+      "split": "validation",
+      "repeat": 1,
+      "correct": false,
+      "independent_passed": false,
+      "reason": "The question asks for a row count, so the contract must use count with column null; counting one column skips its missing values."
+    },
+    {
+      "id": "dsd061",
+      "split": "validation",
+      "repeat": 1,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd010",
+      "split": "validation",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd011",
+      "split": "validation",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd012",
+      "split": "validation",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd013",
+      "split": "validation",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd014",
+      "split": "validation",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd015",
+      "split": "validation",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd019",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd020",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd021",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd022",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd023",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd024",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd025",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd028",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd029",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd030",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd031",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd032",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd033",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd034",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd037",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd038",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd039",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd040",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd041",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd042",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": false,
+      "reason": "The question asks for a row count, so the contract must use count with column null; counting one column skips its missing values."
+    },
+    {
+      "id": "dsd043",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd046",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd047",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd048",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd049",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd050",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd051",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": false,
+      "reason": "The question asks for a row count, so the contract must use count with column null; counting one column skips its missing values."
+    },
+    {
+      "id": "dsd052",
+      "split": "test",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd055",
+      "split": "validation",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd056",
+      "split": "validation",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd057",
+      "split": "validation",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd058",
+      "split": "validation",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd059",
+      "split": "validation",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    },
+    {
+      "id": "dsd060",
+      "split": "validation",
+      "repeat": 2,
+      "correct": false,
+      "independent_passed": false,
+      "reason": "The question asks for a row count, so the contract must use count with column null; counting one column skips its missing values."
+    },
+    {
+      "id": "dsd061",
+      "split": "validation",
+      "repeat": 2,
+      "correct": true,
+      "independent_passed": true,
+      "reason": ""
+    }
+  ]
+}

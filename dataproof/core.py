@@ -20,6 +20,18 @@ class AnalysisError(ValueError):
     pass
 
 
+class ProviderError(RuntimeError):
+    """Groq could not be reached or refused the request. This says nothing about the agent, so it
+    is never turned into an answer, an abstention or a wrong result: callers must stop or retry."""
+
+
+# How long one model call may wait for rate limits or the network before ProviderError.
+# The web app keeps this short; experiments/run_eval.py raises it so that long runs wait out quotas.
+MAX_WAIT_S = 60
+CACHE = None  # experiments set this to a reply store with get(key) / put(key, value)
+LIVE_CALLS = 0
+
+
 def load_table(path):
     path = Path(path)
     if path.suffix.lower() == ".csv":
@@ -112,7 +124,8 @@ def verify(plan, frame, output):
     try:
         validate_plan(plan, frame)
         expected = execute_plan(plan, frame)
-        passed = expected["value"] == output.get("value") and expected["rows_used"] == output.get("rows_used")
+        from .verifier import values_match  # NaN-safe; plain == rejected every correct NaN answer
+        passed = values_match(expected["value"], output.get("value")) and expected["rows_used"] == output.get("rows_used")
         return {"passed": bool(passed), "checks": {"plan_valid": True, "recomputed_value": bool(passed),
                 "rows_used": expected["rows_used"], "source_columns": sorted(set(([plan.get("column")] if plan.get("column") else []) +
                 plan.get("group_by", []) + [f["column"] for f in plan.get("filters", [])]))}}
@@ -121,29 +134,73 @@ def verify(plan, frame, output):
 
 
 def groq_json(messages, model=None):
+    """Return (parsed JSON reply, usage). Model mistakes raise AnalysisError, outages ProviderError."""
+    global LIVE_CALLS
+    model = model or os.getenv("GROQ_MODEL", "openai/gpt-oss-20b")
+    cache_key = [model, messages]
+    entry = CACHE.get(cache_key) if CACHE is not None else None
+    if entry is None:
+        started = time.perf_counter()
+        entry, waited = _groq_call(model, messages)
+        entry["call_ms"] = round((time.perf_counter() - started - waited) * 1000, 2)
+        LIVE_CALLS += 1
+        if CACHE is not None:
+            CACHE.put(cache_key, entry)
+        replayed = 0
+    else:
+        replayed = entry["call_ms"]
+    if "error" in entry:
+        raise AnalysisError(entry["error"])
+    usage = dict(entry["usage"], replayed_ms=replayed, wait_ms=entry.get("wait_ms", 0) if not replayed else 0)
+    try:
+        return json.loads(entry["content"]), usage
+    except (TypeError, json.JSONDecodeError) as exc:
+        raise AnalysisError("Groq response could not be parsed: " + str(exc)) from exc
+
+
+def _groq_call(model, messages):
+    """One live request. Returns (entry, seconds spent waiting); waits are excluded from latency."""
     key = os.environ.get("GROQ_API_KEY")
     if not key:
-        raise AnalysisError("Set GROQ_API_KEY in the local environment.")
-    body = json.dumps({"model": model or os.getenv("GROQ_MODEL", "openai/gpt-oss-20b"),
-                       "messages": messages, "temperature": 0, "response_format": {"type": "json_object"}}).encode()
-    req = urllib.request.Request("https://api.groq.com/openai/v1/chat/completions", body,
+        raise ProviderError("Set GROQ_API_KEY in the local environment.")
+    body = json.dumps({"model": model, "messages": messages, "temperature": 0,
+                       "response_format": {"type": "json_object"}}).encode()
+    waited, attempt = 0.0, 0
+    while True:
+        req = urllib.request.Request("https://api.groq.com/openai/v1/chat/completions", body,
             {"Authorization": "Bearer " + key, "Content-Type": "application/json", "User-Agent": "DataProof/0.1"})
-    for attempt in range(6):
+        tried = time.perf_counter()
+        pause = min(2 ** (attempt + 1), 60)
         try:
             with urllib.request.urlopen(req, timeout=45) as res:
                 data = json.load(res)
-            return json.loads(data["choices"][0]["message"]["content"]), data.get("usage", {})
+            return {"content": data["choices"][0]["message"]["content"], "usage": {
+                        k: v for k, v in data.get("usage", {}).items() if isinstance(v, (int, float))},
+                    "wait_ms": round(waited * 1000, 2)}, waited
         except urllib.error.HTTPError as exc:
-            if exc.code not in {429, 500, 502, 503, 504} or attempt == 5:
-                detail = "rate limit or service unavailable" if exc.code in {429, 500, 502, 503, 504} else exc.read(300).decode("utf-8", "replace")
-                raise AnalysisError("Groq HTTP error " + str(exc.code) + ": " + detail) from exc
-            time.sleep(min(2 ** (attempt + 1), 20))
-        except urllib.error.URLError as exc:
-            if attempt == 5:
-                raise AnalysisError("Groq request failed after retries: " + str(exc)) from exc
-            time.sleep(min(2 ** (attempt + 1), 20))
-        except (KeyError, json.JSONDecodeError) as exc:
-            raise AnalysisError("Groq response could not be parsed: " + str(exc)) from exc
+            detail = exc.read(2000).decode("utf-8", "replace")
+            if exc.code == 400 and "json_validate_failed" in detail:
+                # The model itself failed to write JSON: a genuine agent failure, so it is scored.
+                return {"error": "Groq HTTP error 400: model did not produce valid JSON", "usage": {}}, waited
+            if exc.code not in {429, 500, 502, 503, 504}:
+                raise ProviderError(f"Groq HTTP error {exc.code}. " + (
+                    "Check that GROQ_API_KEY is valid." if exc.code in {401, 403} else detail[:300])) from exc
+            try:
+                pause = max(pause, float(exc.headers.get("retry-after") or 0) + 1)
+            except ValueError:
+                pass
+            limit = re.search(r"on ([\w ]+\(\w+\): Limit \d+, Used \d+)", detail)
+            reason = "rate limit, " + limit.group(1) if limit else f"HTTP {exc.code}"
+        except (OSError, KeyError, json.JSONDecodeError) as exc:  # network down, timeout, truncated reply
+            reason = "connection problem (" + type(exc).__name__ + ")"
+        waited += time.perf_counter() - tried
+        if waited + pause > MAX_WAIT_S:
+            raise ProviderError(f"Groq unavailable: {reason}. Gave up after {waited:.0f} s.")
+        if pause > 60:
+            print(f"  Groq {reason}; waiting {pause / 60:.0f} min, then continuing", flush=True)
+        time.sleep(pause)
+        waited += pause
+        attempt += 1
 
 
 SYSTEM = """You are a careful data analyst. Return only a JSON object with keys operation, column, filters, group_by, assumptions, clarification. Operations: count,sum,mean,min,max,median,nunique. Filters are objects with column,op,value; op is eq,ne,gt,ge,lt,le. Use exact column names. In these benchmark questions, 'total COLUMN' explicitly means sum COLUMN. 'How many rows' explicitly means count with column null, so missing values in a column do not change the row count. If the user's metric, time range, grouping, or filter is materially ambiguous, set clarification to a concise question and do not guess. Never invent columns. No Python code."""
@@ -165,14 +222,33 @@ def heuristic_plan(question, frame):
 
 @dataclass
 class Config:
-    contract: bool = True
-    verifier: bool = True
-    abstention: bool = True
-    provider: str = "groq"
+    contract: bool = True      # G1: contract instruction in the planner prompt
+    verifier: bool = True      # G2: verify before answering
+    independent: bool = True   # G2: SQL recomputation + question/contract critic (False = v1 same-engine recompute)
+    abstention: bool = True    # G3: clarification / abstention controller
+    repair: bool = True        # G3: one bounded repair turn fed with the verifier's reason
+    provider: str = "groq"     # groq | heuristic | codegen (DSBench-style code-writing agent, E2)
+    max_repairs: int = 1
+    codegen_may_clarify: bool = False  # E2 only: allow the code-writing agent to ask a question
+
+
+REPAIR = ("Your previous plan was rejected for this reason: {reason}\n"
+          "Return a corrected JSON object with the same keys. If the question is genuinely ambiguous, "
+          "set clarification instead of guessing.")
+
+
+def _add_usage(total, extra):
+    for key, value in (extra or {}).items():
+        if isinstance(value, (int, float)):
+            total[key] = total.get(key, 0) + value
+    return total
 
 
 def run(question, frame, config=None):
     config = config or Config()
+    if config.provider == "codegen":
+        from .codegen_agent import run_codegen
+        return run_codegen(question, frame, may_clarify=config.codegen_may_clarify)
     trace = []
     started = time.perf_counter()
     usage = {}
@@ -183,30 +259,58 @@ def run(question, frame, config=None):
     try:
         if config.provider == "heuristic":
             plan = heuristic_plan(question, frame)
+            messages = None
         elif config.provider == "groq":
-            plan, usage = groq_json([{"role": "system", "content": SYSTEM if config.contract else SYSTEM.replace("If the user's metric, time range, grouping, or filter is materially ambiguous, set clarification to a concise question and do not guess.", "")},
-                {"role": "user", "content": json.dumps({"question": question, "data_profile": card})}])
+            messages = [{"role": "system", "content": SYSTEM if config.contract else SYSTEM.replace("If the user's metric, time range, grouping, or filter is materially ambiguous, set clarification to a concise question and do not guess.", "")},
+                {"role": "user", "content": json.dumps({"question": question, "data_profile": card})}]
+            plan, call_usage = groq_json(messages)
+            _add_usage(usage, call_usage)
         else:
             raise AnalysisError("Unknown provider.")
         event("plan", plan=plan, provider=config.provider)
-        if plan.get("clarification"):
-            if config.abstention:
-                event("clarify", question=plan["clarification"])
-                return {"status": "clarify", "answer": plan["clarification"], "trace": trace, "usage": usage}
-            raise AnalysisError("Planner did not produce a complete plan.")
-        validate_plan(plan, frame)
-        event("contract", valid=True, enabled=config.contract)
-        output = execute_plan(plan, frame)
-        event("execute", output=output)
-        verdict = verify(plan, frame, output) if config.verifier else {"passed": True, "checks": {"disabled": True}}
-        event("verify", verdict=verdict)
-        if not verdict["passed"]:
-            raise AnalysisError("Independent verification failed.")
+        repairs = 0
+        while True:
+            if not isinstance(plan, dict):
+                raise AnalysisError("Plan must be a JSON object.")
+            if plan.get("clarification"):
+                if config.abstention:
+                    event("clarify", question=plan["clarification"])
+                    return {"status": "clarify", "answer": plan["clarification"], "trace": trace, "usage": usage,
+                            "repairs": repairs}
+                raise AnalysisError("Planner did not produce a complete plan.")
+            try:
+                validate_plan(plan, frame)
+                event("contract", valid=True, enabled=config.contract)
+                output = execute_plan(plan, frame)
+                event("execute", output=output)
+                if not config.verifier:
+                    verdict = {"passed": True, "checks": {"disabled": True}}
+                elif config.independent:
+                    from .verifier import verify_independent
+                    verdict = verify_independent(question, plan, frame, output)
+                else:
+                    verdict = verify(plan, frame, output)
+                event("verify", verdict=verdict)
+                if not verdict["passed"]:
+                    raise AnalysisError("Independent verification failed: " + verdict.get("reason", ""))
+                break
+            except AnalysisError as exc:
+                can_repair = (config.repair and messages is not None and repairs < config.max_repairs
+                              and not str(exc).startswith("Groq "))
+                if not can_repair:
+                    raise
+                repairs += 1
+                event("repair", attempt=repairs, reason=str(exc))
+                messages = messages + [{"role": "assistant", "content": json.dumps(plan)},
+                                       {"role": "user", "content": REPAIR.format(reason=str(exc))}]
+                plan, call_usage = groq_json(messages)
+                _add_usage(usage, call_usage)
+                event("plan", plan=plan, provider=config.provider, repair=repairs)
         event("answer", value=output["value"])
         return {"status": "answered", "answer": output["value"], "evidence": verdict,
-                "plan": plan, "rows_used": output["rows_used"], "trace": trace, "usage": usage}
+                "plan": plan, "rows_used": output["rows_used"], "trace": trace, "usage": usage, "repairs": repairs}
     except (AnalysisError, KeyError, TypeError, ValueError) as exc:
-        provider_error = str(exc).startswith("Groq ") or str(exc).startswith("Set GROQ_API_KEY")
+        provider_error = str(exc).startswith("Groq ")  # malformed model reply; outages raise ProviderError
         state = "error" if provider_error or not config.abstention else "abstain"
         event(state, reason=str(exc))
         return {"status": "error" if state == "error" else "abstained", "answer": str(exc), "trace": trace, "usage": usage}
