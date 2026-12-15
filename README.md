@@ -1,5 +1,7 @@
 # DataProof
 
+AI4015 Agentic AI semester project DP-01, by Eraj Zaman (22I-1296). Supervisor: Muhammad Owais.
+
 DataProof is a research prototype for auditable tabular question answering. It profiles an uploaded CSV/XLSX file, asks a Groq model for a structured analysis plan, executes only allowlisted operations, independently recomputes the result, and returns an answer, clarification, or abstention with a saved trajectory.
 
 ## Architecture
