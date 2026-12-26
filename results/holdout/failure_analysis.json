@@ -4,42 +4,36 @@
   "of_runs": 180,
   "categories": {
     "critic_false_rejection": {
-      "runs": 24,
+      "runs": 20,
       "tasks": [
         "hld001",
         "hld007",
         "hld015",
         "hld037",
-        "hld038",
         "hld039",
         "hld050",
         "hld051"
-      ],
-      "statuses": {
-        "clarify": 12,
-        "abstained": 11,
-        "error": 1
-      }
+      ]
+    },
+    "unneeded_planner_clarification": {
+      "runs": 4,
+      "tasks": [
+        "hld001",
+        "hld046"
+      ]
+    },
+    "wrong_plan_stopped_by_verifier": {
+      "runs": 3,
+      "tasks": [
+        "hld038"
+      ]
     },
     "condition_not_expressible_in_contract": {
       "runs": 3,
       "tasks": [
         "hld044"
-      ],
-      "statuses": {
-        "error": 1,
-        "clarify": 2
-      }
-    },
-    "unneeded_planner_clarification": {
-      "runs": 3,
-      "tasks": [
-        "hld046"
-      ],
-      "statuses": {
-        "clarify": 3
-      }
+      ]
     }
   },
-  "note": "Categories assigned by inspecting the traces (verifier reasons and planner outputs). Two runs (hld007 repeat 1, hld044 repeat 0) ended in invalid JSON from the model during a repair turn."
+  "note": "Corrected 2026-12-26: the value of each rejected first plan was compared with the expected answer. hld038's plan was wrong (Activity filter missing) and hld001 repeat 0 was a planner clarification; both had been counted as critic false rejections (24). hld001 is in two categories. Two runs (hld007 repeat 1, hld044 repeat 0) ended in invalid JSON during a repair turn."
 }
